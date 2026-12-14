@@ -1,6 +1,6 @@
 {
   "source": "https://m.xiuliuhe.org/api/",
-  "generated": "2026-12-01T14:20:13",
+  "generated": "2026-12-14T14:42:14",
   "categories": [
     {
       "id": 1,
@@ -1113,6 +1113,116 @@
       ],
       "albums": [
         {
+          "id": 34,
+          "title": "菩提之路",
+          "total": 5,
+          "album_num": "56-148",
+          "cover": "https://m.xiuliuhe.org/static/image/56-148.jpg",
+          "author": "劉素雲老師",
+          "path": [
+            "专题讲演"
+          ],
+          "episodes": [
+            {
+              "id": 208,
+              "title": "菩提之路-第1集",
+              "video": "56-148-0001",
+              "audio": null,
+              "cover": null,
+              "lecture_time": "2025-11-22",
+              "update_time": 1763740800,
+              "author": "刘素云老师",
+              "episode": 1,
+              "num": "56-148-0001"
+            },
+            {
+              "id": 209,
+              "title": "菩提之路-第2集",
+              "video": "56-148-0002",
+              "audio": null,
+              "cover": null,
+              "lecture_time": "2025-11-22",
+              "update_time": 1763740800,
+              "author": "刘素云老师",
+              "episode": 2,
+              "num": "56-148-0002"
+            },
+            {
+              "id": 210,
+              "title": "菩提之路-第3集",
+              "video": "56-148-0003",
+              "audio": null,
+              "cover": null,
+              "lecture_time": "2025-11-22",
+              "update_time": 1763740800,
+              "author": "刘素云老师",
+              "episode": 3,
+              "num": "56-148-0003"
+            },
+            {
+              "id": 211,
+              "title": "菩提之路-第4集",
+              "video": "56-148-0004",
+              "audio": null,
+              "cover": null,
+              "lecture_time": "2025-11-22",
+              "update_time": 1763740800,
+              "author": "刘素云老师",
+              "episode": 4,
+              "num": "56-148-0004"
+            },
+            {
+              "id": 212,
+              "title": "菩提之路-第5集",
+              "video": "56-148-0005",
+              "audio": null,
+              "cover": null,
+              "lecture_time": "2025-11-22",
+              "update_time": 1763740800,
+              "author": "刘素云老师",
+              "episode": 5,
+              "num": "56-148-0005"
+            }
+          ]
+        },
+        {
+          "id": 35,
+          "title": "答疑解難",
+          "total": 2,
+          "album_num": "56-149",
+          "cover": "https://m.xiuliuhe.org/static/image/56-149.jpg",
+          "author": "劉素雲老師",
+          "path": [
+            "专题讲演"
+          ],
+          "episodes": [
+            {
+              "id": 213,
+              "title": "答疑解難-第1集",
+              "video": "56-149-0001",
+              "audio": null,
+              "cover": null,
+              "lecture_time": "2025-11-22",
+              "update_time": 1763740800,
+              "author": "刘素云老师",
+              "episode": 1,
+              "num": "56-149-0001"
+            },
+            {
+              "id": 214,
+              "title": "答疑解難-第2集",
+              "video": "56-149-0002",
+              "audio": null,
+              "cover": null,
+              "lecture_time": "2025-11-22",
+              "update_time": 1763740800,
+              "author": "刘素云老师",
+              "episode": 2,
+              "num": "56-149-0002"
+            }
+          ]
+        },
+        {
           "id": 36,
           "title": "極樂歸舟",
           "total": 7,
@@ -1210,217 +1320,9 @@
           ]
         },
         {
-          "id": 33,
-          "title": "我為淨土鼓與呼",
-          "total": 5,
-          "album_num": "56-137",
-          "cover": "https://m.xiuliuhe.org/static/image/56-137.jpg",
-          "author": "劉素雲老師",
-          "path": [
-            "专题讲演"
-          ],
-          "episodes": [
-            {
-              "id": 203,
-              "title": "我為淨土鼓與呼-第1集",
-              "video": "56-137-0001",
-              "audio": null,
-              "cover": null,
-              "lecture_time": "2025-11-22",
-              "update_time": 1763740800,
-              "author": "刘素云老师",
-              "episode": 1,
-              "num": "56-137-0001"
-            },
-            {
-              "id": 204,
-              "title": "我為淨土鼓與呼-第2集",
-              "video": "56-137-0002",
-              "audio": null,
-              "cover": null,
-              "lecture_time": "2025-11-22",
-              "update_time": 1763740800,
-              "author": "刘素云老师",
-              "episode": 2,
-              "num": "56-137-0002"
-            },
-            {
-              "id": 205,
-              "title": "我為淨土鼓與呼-第3集",
-              "video": "56-137-0003",
-              "audio": null,
-              "cover": null,
-              "lecture_time": "2025-11-22",
-              "update_time": 1763740800,
-              "author": "刘素云老师",
-              "episode": 3,
-              "num": "56-137-0003"
-            },
-            {
-              "id": 206,
-              "title": "我為淨土鼓與呼-第4集",
-              "video": "56-137-0004",
-              "audio": null,
-              "cover": null,
-              "lecture_time": "2025-11-22",
-              "update_time": 1763740800,
-              "author": "刘素云老师",
-              "episode": 4,
-              "num": "56-137-0004"
-            },
-            {
-              "id": 207,
-              "title": "我為淨土鼓與呼-第5集",
-              "video": "56-137-0005",
-              "audio": null,
-              "cover": null,
-              "lecture_time": "2025-11-22",
-              "update_time": 1763740800,
-              "author": "刘素云老师",
-              "episode": 5,
-              "num": "56-137-0005"
-            }
-          ]
-        },
-        {
-          "id": 35,
-          "title": "答疑解難",
-          "total": 2,
-          "album_num": "56-149",
-          "cover": "https://m.xiuliuhe.org/static/image/56-149.jpg",
-          "author": "劉素雲老師",
-          "path": [
-            "专题讲演"
-          ],
-          "episodes": [
-            {
-              "id": 213,
-              "title": "答疑解難-第1集",
-              "video": "56-149-0001",
-              "audio": null,
-              "cover": null,
-              "lecture_time": "2025-11-22",
-              "update_time": 1763740800,
-              "author": "刘素云老师",
-              "episode": 1,
-              "num": "56-149-0001"
-            },
-            {
-              "id": 214,
-              "title": "答疑解難-第2集",
-              "video": "56-149-0002",
-              "audio": null,
-              "cover": null,
-              "lecture_time": "2025-11-22",
-              "update_time": 1763740800,
-              "author": "刘素云老师",
-              "episode": 2,
-              "num": "56-149-0002"
-            }
-          ]
-        },
-        {
-          "id": 38,
-          "title": "中华民族任重道远 拯救世界力挽狂澜",
-          "total": 1,
-          "album_num": "PC-047",
-          "cover": "https://m.xiuliuhe.org/static/image/PC-046.jpg",
-          "author": "劉素雲老師",
-          "path": [
-            "专题讲演"
-          ],
-          "episodes": [
-            {
-              "id": 238,
-              "title": "中华民族任重道远 拯救世界力挽狂澜-全1集",
-              "video": "PC-047-0001",
-              "audio": null,
-              "cover": null,
-              "lecture_time": "2026-10-18",
-              "update_time": 1792252800,
-              "author": "刘素云老师",
-              "episode": 1,
-              "num": "PC-047-0001"
-            }
-          ]
-        },
-        {
-          "id": 34,
-          "title": "菩提之路",
-          "total": 5,
-          "album_num": "56-148",
-          "cover": "https://m.xiuliuhe.org/static/image/56-148.jpg",
-          "author": "劉素雲老師",
-          "path": [
-            "专题讲演"
-          ],
-          "episodes": [
-            {
-              "id": 208,
-              "title": "菩提之路-第1集",
-              "video": "56-148-0001",
-              "audio": null,
-              "cover": null,
-              "lecture_time": "2025-11-22",
-              "update_time": 1763740800,
-              "author": "刘素云老师",
-              "episode": 1,
-              "num": "56-148-0001"
-            },
-            {
-              "id": 209,
-              "title": "菩提之路-第2集",
-              "video": "56-148-0002",
-              "audio": null,
-              "cover": null,
-              "lecture_time": "2025-11-22",
-              "update_time": 1763740800,
-              "author": "刘素云老师",
-              "episode": 2,
-              "num": "56-148-0002"
-            },
-            {
-              "id": 210,
-              "title": "菩提之路-第3集",
-              "video": "56-148-0003",
-              "audio": null,
-              "cover": null,
-              "lecture_time": "2025-11-22",
-              "update_time": 1763740800,
-              "author": "刘素云老师",
-              "episode": 3,
-              "num": "56-148-0003"
-            },
-            {
-              "id": 211,
-              "title": "菩提之路-第4集",
-              "video": "56-148-0004",
-              "audio": null,
-              "cover": null,
-              "lecture_time": "2025-11-22",
-              "update_time": 1763740800,
-              "author": "刘素云老师",
-              "episode": 4,
-              "num": "56-148-0004"
-            },
-            {
-              "id": 212,
-              "title": "菩提之路-第5集",
-              "video": "56-148-0005",
-              "audio": null,
-              "cover": null,
-              "lecture_time": "2025-11-22",
-              "update_time": 1763740800,
-              "author": "刘素云老师",
-              "episode": 5,
-              "num": "56-148-0005"
-            }
-          ]
-        },
-        {
           "id": 37,
           "title": "智海拾零",
-          "total": 18,
+          "total": 19,
           "album_num": "PC-046",
           "cover": "https://m.xiuliuhe.org/static/image/PC-046.jpg",
           "author": "劉素雲老師",
@@ -1643,6 +1545,116 @@
               "author": "刘素云老师",
               "episode": 18,
               "num": "PC-046-0018"
+            },
+            {
+              "id": 243,
+              "title": "智海拾零 第19集",
+              "video": "PC-046-0019",
+              "audio": "",
+              "cover": "https://m.ciyunfayu.org/uploads/20261203/a243.jpg",
+              "lecture_time": "2026-09-19",
+              "update_time": 1796250177,
+              "author": "刘素云老师",
+              "episode": 19,
+              "num": "PC-046-0019"
+            }
+          ]
+        },
+        {
+          "id": 38,
+          "title": "中华民族任重道远 拯救世界力挽狂澜",
+          "total": 1,
+          "album_num": "PC-047",
+          "cover": "https://m.ciyunfayu.org/static/image/PC-047.jpg",
+          "author": "劉素雲老師",
+          "path": [
+            "专题讲演"
+          ],
+          "episodes": [
+            {
+              "id": 238,
+              "title": "中华民族任重道远 拯救世界力挽狂澜-全1集",
+              "video": "PC-047-0001",
+              "audio": null,
+              "cover": null,
+              "lecture_time": "2026-10-18",
+              "update_time": 1792252800,
+              "author": "刘素云老师",
+              "episode": 1,
+              "num": "PC-047-0001"
+            }
+          ]
+        },
+        {
+          "id": 33,
+          "title": "我為淨土鼓與呼",
+          "total": 5,
+          "album_num": "56-137",
+          "cover": "https://m.xiuliuhe.org/static/image/56-137.jpg",
+          "author": "劉素雲老師",
+          "path": [
+            "专题讲演"
+          ],
+          "episodes": [
+            {
+              "id": 203,
+              "title": "我為淨土鼓與呼-第1集",
+              "video": "56-137-0001",
+              "audio": null,
+              "cover": null,
+              "lecture_time": "2025-11-22",
+              "update_time": 1763740800,
+              "author": "刘素云老师",
+              "episode": 1,
+              "num": "56-137-0001"
+            },
+            {
+              "id": 204,
+              "title": "我為淨土鼓與呼-第2集",
+              "video": "56-137-0002",
+              "audio": null,
+              "cover": null,
+              "lecture_time": "2025-11-22",
+              "update_time": 1763740800,
+              "author": "刘素云老师",
+              "episode": 2,
+              "num": "56-137-0002"
+            },
+            {
+              "id": 205,
+              "title": "我為淨土鼓與呼-第3集",
+              "video": "56-137-0003",
+              "audio": null,
+              "cover": null,
+              "lecture_time": "2025-11-22",
+              "update_time": 1763740800,
+              "author": "刘素云老师",
+              "episode": 3,
+              "num": "56-137-0003"
+            },
+            {
+              "id": 206,
+              "title": "我為淨土鼓與呼-第4集",
+              "video": "56-137-0004",
+              "audio": null,
+              "cover": null,
+              "lecture_time": "2025-11-22",
+              "update_time": 1763740800,
+              "author": "刘素云老师",
+              "episode": 4,
+              "num": "56-137-0004"
+            },
+            {
+              "id": 207,
+              "title": "我為淨土鼓與呼-第5集",
+              "video": "56-137-0005",
+              "audio": null,
+              "cover": null,
+              "lecture_time": "2025-11-22",
+              "update_time": 1763740800,
+              "author": "刘素云老师",
+              "episode": 5,
+              "num": "56-137-0005"
             }
           ]
         },
@@ -1680,6 +1692,80 @@
               "author": "刘素云老师",
               "episode": 2,
               "num": "52-458-0002"
+            }
+          ]
+        },
+        {
+          "id": 32,
+          "title": "學佛答問",
+          "total": 3,
+          "album_num": "56-126",
+          "cover": "https://m.xiuliuhe.org/static/image/56-126.jpg",
+          "author": "劉素雲老師",
+          "path": [
+            "专题讲演"
+          ],
+          "episodes": [
+            {
+              "id": 200,
+              "title": "學佛答問-第1集",
+              "video": "56-126-0001",
+              "audio": null,
+              "cover": null,
+              "lecture_time": "2025-11-22",
+              "update_time": 1763740800,
+              "author": "刘素云老师",
+              "episode": 1,
+              "num": "56-126-0001"
+            },
+            {
+              "id": 201,
+              "title": "學佛答問-第2集",
+              "video": "56-126-0002",
+              "audio": null,
+              "cover": null,
+              "lecture_time": "2025-11-22",
+              "update_time": 1763740800,
+              "author": "刘素云老师",
+              "episode": 2,
+              "num": "56-126-0002"
+            },
+            {
+              "id": 202,
+              "title": "學佛答問-第3集",
+              "video": "56-126-0003",
+              "audio": null,
+              "cover": null,
+              "lecture_time": "2025-11-22",
+              "update_time": 1763740800,
+              "author": "刘素云老师",
+              "episode": 3,
+              "num": "56-126-0003"
+            }
+          ]
+        },
+        {
+          "id": 30,
+          "title": "一門深入 長時薰修",
+          "total": 1,
+          "album_num": "56-099",
+          "cover": "https://m.xiuliuhe.org/static/image/56-099.jpg",
+          "author": "劉素雲老師",
+          "path": [
+            "专题讲演"
+          ],
+          "episodes": [
+            {
+              "id": 188,
+              "title": "一門深入 長時薰修-全1集",
+              "video": "56-099-0001",
+              "audio": null,
+              "cover": null,
+              "lecture_time": "2025-11-22",
+              "update_time": 1763740800,
+              "author": "刘素云老师",
+              "episode": 1,
+              "num": "56-099-0001"
             }
           ]
         },
@@ -1855,205 +1941,6 @@
           ]
         },
         {
-          "id": 30,
-          "title": "一門深入 長時薰修",
-          "total": 1,
-          "album_num": "56-099",
-          "cover": "https://m.xiuliuhe.org/static/image/56-099.jpg",
-          "author": "劉素雲老師",
-          "path": [
-            "专题讲演"
-          ],
-          "episodes": [
-            {
-              "id": 188,
-              "title": "一門深入 長時薰修-全1集",
-              "video": "56-099-0001",
-              "audio": null,
-              "cover": null,
-              "lecture_time": "2025-11-22",
-              "update_time": 1763740800,
-              "author": "刘素云老师",
-              "episode": 1,
-              "num": "56-099-0001"
-            }
-          ]
-        },
-        {
-          "id": 25,
-          "title": "善待眾生就是善待自己",
-          "total": 1,
-          "album_num": "52-452",
-          "cover": "https://m.xiuliuhe.org/static/image/52-452.jpg",
-          "author": "劉素雲老師",
-          "path": [
-            "专题讲演"
-          ],
-          "episodes": [
-            {
-              "id": 184,
-              "title": "善待眾生就是善待自己-全1集",
-              "video": "52-452-0001",
-              "audio": null,
-              "cover": null,
-              "lecture_time": "2025-11-22",
-              "update_time": 1763740800,
-              "author": "刘素云老师",
-              "episode": 1,
-              "num": "52-452-0001"
-            }
-          ]
-        },
-        {
-          "id": 26,
-          "title": "走出學佛誤區 開啟智慧之門",
-          "total": 1,
-          "album_num": "52-453",
-          "cover": "https://m.xiuliuhe.org/static/image/52-453.jpg",
-          "author": "劉素雲老師",
-          "path": [
-            "专题讲演"
-          ],
-          "episodes": [
-            {
-              "id": 185,
-              "title": "走出學佛誤區 開啟智慧之門-全1集",
-              "video": "52-453-0001",
-              "audio": null,
-              "cover": null,
-              "lecture_time": "2025-11-22",
-              "update_time": 1763740800,
-              "author": "刘素云老师",
-              "episode": 1,
-              "num": "52-453-0001"
-            }
-          ]
-        },
-        {
-          "id": 32,
-          "title": "學佛答問",
-          "total": 3,
-          "album_num": "56-126",
-          "cover": "https://m.xiuliuhe.org/static/image/56-126.jpg",
-          "author": "劉素雲老師",
-          "path": [
-            "专题讲演"
-          ],
-          "episodes": [
-            {
-              "id": 200,
-              "title": "學佛答問-第1集",
-              "video": "56-126-0001",
-              "audio": null,
-              "cover": null,
-              "lecture_time": "2025-11-22",
-              "update_time": 1763740800,
-              "author": "刘素云老师",
-              "episode": 1,
-              "num": "56-126-0001"
-            },
-            {
-              "id": 201,
-              "title": "學佛答問-第2集",
-              "video": "56-126-0002",
-              "audio": null,
-              "cover": null,
-              "lecture_time": "2025-11-22",
-              "update_time": 1763740800,
-              "author": "刘素云老师",
-              "episode": 2,
-              "num": "56-126-0002"
-            },
-            {
-              "id": 202,
-              "title": "學佛答問-第3集",
-              "video": "56-126-0003",
-              "audio": null,
-              "cover": null,
-              "lecture_time": "2025-11-22",
-              "update_time": 1763740800,
-              "author": "刘素云老师",
-              "episode": 3,
-              "num": "56-126-0003"
-            }
-          ]
-        },
-        {
-          "id": 23,
-          "title": "和諧家庭",
-          "total": 1,
-          "album_num": "52-445",
-          "cover": "https://m.xiuliuhe.org/static/image/52-445.jpg",
-          "author": "劉素雲老師",
-          "path": [
-            "专题讲演"
-          ],
-          "episodes": [
-            {
-              "id": 182,
-              "title": "和諧家庭-全1集",
-              "video": "52-445-0001",
-              "audio": null,
-              "cover": null,
-              "lecture_time": "2025-11-22",
-              "update_time": 1763740800,
-              "author": "刘素云老师",
-              "episode": 1,
-              "num": "52-445-0001"
-            }
-          ]
-        },
-        {
-          "id": 24,
-          "title": "我們該做些什麼",
-          "total": 1,
-          "album_num": "52-446",
-          "cover": "https://m.xiuliuhe.org/static/image/52-446.jpg",
-          "author": "劉素雲老師",
-          "path": [
-            "专题讲演"
-          ],
-          "episodes": [
-            {
-              "id": 183,
-              "title": "我們該做些什麼-全1集",
-              "video": "52-446-0001",
-              "audio": null,
-              "cover": null,
-              "lecture_time": "2025-11-22",
-              "update_time": 1763740800,
-              "author": "刘素云老师",
-              "episode": 1,
-              "num": "52-446-0001"
-            }
-          ]
-        },
-        {
-          "id": 22,
-          "title": "淨土大經解演義學習心得",
-          "total": 1,
-          "album_num": "52-444",
-          "cover": "https://m.xiuliuhe.org/static/image/52-444.jpg",
-          "author": "劉素雲老師",
-          "path": [
-            "专题讲演"
-          ],
-          "episodes": [
-            {
-              "id": 181,
-              "title": "淨土大經解演義學習心得-全1集",
-              "video": "52-444-0001",
-              "audio": null,
-              "cover": null,
-              "lecture_time": "2025-11-22",
-              "update_time": 1763740800,
-              "author": "刘素云老师",
-              "episode": 1,
-              "num": "52-444-0001"
-            }
-          ]
-        },
-        {
           "id": 21,
           "title": "相由心生 境隨心轉",
           "total": 7,
@@ -2151,27 +2038,127 @@
           ]
         },
         {
-          "id": 18,
-          "title": "師父我聽懂了",
+          "id": 26,
+          "title": "走出學佛誤區 開啟智慧之門",
           "total": 1,
-          "album_num": "PC-039",
-          "cover": "https://m.xiuliuhe.org/static/image/PC-039.jpg",
+          "album_num": "52-453",
+          "cover": "https://m.xiuliuhe.org/static/image/52-453.jpg",
           "author": "劉素雲老師",
           "path": [
             "专题讲演"
           ],
           "episodes": [
             {
-              "id": 168,
-              "title": "師父我聽懂了-第1集",
-              "video": "PC-039-0001",
-              "audio": "",
-              "cover": "",
-              "lecture_time": "2025-03-22",
-              "update_time": 1752283345,
+              "id": 185,
+              "title": "走出學佛誤區 開啟智慧之門-全1集",
+              "video": "52-453-0001",
+              "audio": null,
+              "cover": null,
+              "lecture_time": "2025-11-22",
+              "update_time": 1763740800,
               "author": "刘素云老师",
               "episode": 1,
-              "num": "PC-039-0001"
+              "num": "52-453-0001"
+            }
+          ]
+        },
+        {
+          "id": 24,
+          "title": "我們該做些什麼",
+          "total": 1,
+          "album_num": "52-446",
+          "cover": "https://m.xiuliuhe.org/static/image/52-446.jpg",
+          "author": "劉素雲老師",
+          "path": [
+            "专题讲演"
+          ],
+          "episodes": [
+            {
+              "id": 183,
+              "title": "我們該做些什麼-全1集",
+              "video": "52-446-0001",
+              "audio": null,
+              "cover": null,
+              "lecture_time": "2025-11-22",
+              "update_time": 1763740800,
+              "author": "刘素云老师",
+              "episode": 1,
+              "num": "52-446-0001"
+            }
+          ]
+        },
+        {
+          "id": 25,
+          "title": "善待眾生就是善待自己",
+          "total": 1,
+          "album_num": "52-452",
+          "cover": "https://m.xiuliuhe.org/static/image/52-452.jpg",
+          "author": "劉素雲老師",
+          "path": [
+            "专题讲演"
+          ],
+          "episodes": [
+            {
+              "id": 184,
+              "title": "善待眾生就是善待自己-全1集",
+              "video": "52-452-0001",
+              "audio": null,
+              "cover": null,
+              "lecture_time": "2025-11-22",
+              "update_time": 1763740800,
+              "author": "刘素云老师",
+              "episode": 1,
+              "num": "52-452-0001"
+            }
+          ]
+        },
+        {
+          "id": 22,
+          "title": "淨土大經解演義學習心得",
+          "total": 1,
+          "album_num": "52-444",
+          "cover": "https://m.xiuliuhe.org/static/image/52-444.jpg",
+          "author": "劉素雲老師",
+          "path": [
+            "专题讲演"
+          ],
+          "episodes": [
+            {
+              "id": 181,
+              "title": "淨土大經解演義學習心得-全1集",
+              "video": "52-444-0001",
+              "audio": null,
+              "cover": null,
+              "lecture_time": "2025-11-22",
+              "update_time": 1763740800,
+              "author": "刘素云老师",
+              "episode": 1,
+              "num": "52-444-0001"
+            }
+          ]
+        },
+        {
+          "id": 23,
+          "title": "和諧家庭",
+          "total": 1,
+          "album_num": "52-445",
+          "cover": "https://m.xiuliuhe.org/static/image/52-445.jpg",
+          "author": "劉素雲老師",
+          "path": [
+            "专题讲演"
+          ],
+          "episodes": [
+            {
+              "id": 182,
+              "title": "和諧家庭-全1集",
+              "video": "52-445-0001",
+              "audio": null,
+              "cover": null,
+              "lecture_time": "2025-11-22",
+              "update_time": 1763740800,
+              "author": "刘素云老师",
+              "episode": 1,
+              "num": "52-445-0001"
             }
           ]
         },
@@ -2237,31 +2224,6 @@
           ]
         },
         {
-          "id": 17,
-          "title": "聖哲 應運而生",
-          "total": 1,
-          "album_num": "PC-038",
-          "cover": "https://m.xiuliuhe.org/static/image/PC-038.jpg",
-          "author": "劉素雲老師",
-          "path": [
-            "专题讲演"
-          ],
-          "episodes": [
-            {
-              "id": 167,
-              "title": "聖哲 應運而生-第1集",
-              "video": "PC-038-0001",
-              "audio": "",
-              "cover": "",
-              "lecture_time": "2025-02-08",
-              "update_time": 1741867926,
-              "author": "刘素云老师",
-              "episode": 1,
-              "num": "PC-038-0001"
-            }
-          ]
-        },
-        {
           "id": 20,
           "title": "六和小院六和人",
           "total": 4,
@@ -2319,6 +2281,56 @@
               "author": "刘素云老师",
               "episode": 3,
               "num": "PC-041-0003"
+            }
+          ]
+        },
+        {
+          "id": 17,
+          "title": "聖哲 應運而生",
+          "total": 1,
+          "album_num": "PC-038",
+          "cover": "https://m.xiuliuhe.org/static/image/PC-038.jpg",
+          "author": "劉素雲老師",
+          "path": [
+            "专题讲演"
+          ],
+          "episodes": [
+            {
+              "id": 167,
+              "title": "聖哲 應運而生-第1集",
+              "video": "PC-038-0001",
+              "audio": "",
+              "cover": "",
+              "lecture_time": "2025-02-08",
+              "update_time": 1741867926,
+              "author": "刘素云老师",
+              "episode": 1,
+              "num": "PC-038-0001"
+            }
+          ]
+        },
+        {
+          "id": 18,
+          "title": "師父我聽懂了",
+          "total": 1,
+          "album_num": "PC-039",
+          "cover": "https://m.xiuliuhe.org/static/image/PC-039.jpg",
+          "author": "劉素雲老師",
+          "path": [
+            "专题讲演"
+          ],
+          "episodes": [
+            {
+              "id": 168,
+              "title": "師父我聽懂了-第1集",
+              "video": "PC-039-0001",
+              "audio": "",
+              "cover": "",
+              "lecture_time": "2025-03-22",
+              "update_time": 1752283345,
+              "author": "刘素云老师",
+              "episode": 1,
+              "num": "PC-039-0001"
             }
           ]
         },
@@ -2398,43 +2410,6 @@
           ]
         },
         {
-          "id": 13,
-          "title": "學釋迦佛 走釋迦路",
-          "total": 2,
-          "album_num": "56-115",
-          "cover": "https://i.yyii.info/uploads/image/video/album/2017/12/07bd943aedb6730705a54fda1dd8277b.jpg",
-          "author": "劉素雲老師",
-          "path": [
-            "专题讲演"
-          ],
-          "episodes": [
-            {
-              "id": 148,
-              "title": "學釋迦佛 走釋迦路-第1集",
-              "video": "56-115-0001",
-              "audio": "",
-              "cover": "",
-              "lecture_time": "2024-08-02",
-              "update_time": 1722599503,
-              "author": "刘素云老师",
-              "episode": 1,
-              "num": "56-115-0001"
-            },
-            {
-              "id": 149,
-              "title": "學釋迦佛 走釋迦路-第2集",
-              "video": "56-115-0002",
-              "audio": "",
-              "cover": "",
-              "lecture_time": "2024-08-02",
-              "update_time": 1722599503,
-              "author": "刘素云老师",
-              "episode": 2,
-              "num": "56-115-0002"
-            }
-          ]
-        },
-        {
           "id": 10,
           "title": "覺海之舟",
           "total": 5,
@@ -2504,31 +2479,6 @@
               "author": "刘素云老师",
               "episode": 5,
               "num": "56-124-0005"
-            }
-          ]
-        },
-        {
-          "id": 12,
-          "title": "平凡人生 表非凡大法",
-          "total": 1,
-          "album_num": "PC-030",
-          "cover": "https://i.yyii.info/uploads/image/video/album/20221122/3ea9d64983e961edaaa41dabcc051d6e.jpg",
-          "author": "劉素雲老師",
-          "path": [
-            "专题讲演"
-          ],
-          "episodes": [
-            {
-              "id": 155,
-              "title": "平凡人生 表非凡大法-全1集",
-              "video": "PC-030-0001",
-              "audio": "",
-              "cover": "",
-              "lecture_time": "2024-08-03",
-              "update_time": 1722599503,
-              "author": "刘素云老师",
-              "episode": 1,
-              "num": "PC-030-0001"
             }
           ]
         },
@@ -2666,6 +2616,31 @@
           ]
         },
         {
+          "id": 12,
+          "title": "平凡人生 表非凡大法",
+          "total": 1,
+          "album_num": "PC-030",
+          "cover": "https://i.yyii.info/uploads/image/video/album/20221122/3ea9d64983e961edaaa41dabcc051d6e.jpg",
+          "author": "劉素雲老師",
+          "path": [
+            "专题讲演"
+          ],
+          "episodes": [
+            {
+              "id": 155,
+              "title": "平凡人生 表非凡大法-全1集",
+              "video": "PC-030-0001",
+              "audio": "",
+              "cover": "",
+              "lecture_time": "2024-08-03",
+              "update_time": 1722599503,
+              "author": "刘素云老师",
+              "episode": 1,
+              "num": "PC-030-0001"
+            }
+          ]
+        },
+        {
           "id": 9,
           "title": "慧海拾貝",
           "total": 9,
@@ -2787,99 +2762,39 @@
           ]
         },
         {
-          "id": 6,
-          "title": "釋迦所以興出世 唯說彌陀本願海",
-          "total": 7,
-          "album_num": "PC-028",
-          "cover": "https://i.yyii.info/uploads/image/video/album/20221031/69c9f00c18a7d664dc34ea2a698482cd.jpg",
+          "id": 13,
+          "title": "學釋迦佛 走釋迦路",
+          "total": 2,
+          "album_num": "56-115",
+          "cover": "https://i.yyii.info/uploads/image/video/album/2017/12/07bd943aedb6730705a54fda1dd8277b.jpg",
           "author": "劉素雲老師",
           "path": [
             "专题讲演"
           ],
           "episodes": [
             {
-              "id": 102,
-              "title": "釋迦所以興出世 唯說彌陀本願海-第1集",
-              "video": "PC-028-0001",
+              "id": 148,
+              "title": "學釋迦佛 走釋迦路-第1集",
+              "video": "56-115-0001",
               "audio": "",
               "cover": "",
               "lecture_time": "2024-08-02",
               "update_time": 1722599503,
               "author": "刘素云老师",
               "episode": 1,
-              "num": "PC-028-0001"
+              "num": "56-115-0001"
             },
             {
-              "id": 103,
-              "title": "釋迦所以興出世 唯說彌陀本願海-第2集",
-              "video": "PC-028-0002",
+              "id": 149,
+              "title": "學釋迦佛 走釋迦路-第2集",
+              "video": "56-115-0002",
               "audio": "",
               "cover": "",
               "lecture_time": "2024-08-02",
               "update_time": 1722599503,
               "author": "刘素云老师",
               "episode": 2,
-              "num": "PC-028-0002"
-            },
-            {
-              "id": 104,
-              "title": "釋迦所以興出世 唯說彌陀本願海-第3集",
-              "video": "PC-028-0003",
-              "audio": "",
-              "cover": "",
-              "lecture_time": "2024-08-02",
-              "update_time": 1722599503,
-              "author": "刘素云老师",
-              "episode": 3,
-              "num": "PC-028-0003"
-            },
-            {
-              "id": 105,
-              "title": "釋迦所以興出世 唯說彌陀本願海-第4集",
-              "video": "PC-028-0004",
-              "audio": "",
-              "cover": "",
-              "lecture_time": "2024-08-02",
-              "update_time": 1722599503,
-              "author": "刘素云老师",
-              "episode": 4,
-              "num": "PC-028-0004"
-            },
-            {
-              "id": 106,
-              "title": "釋迦所以興出世 唯說彌陀本願海-第5集",
-              "video": "PC-028-0005",
-              "audio": "",
-              "cover": "",
-              "lecture_time": "2024-08-02",
-              "update_time": 1722599503,
-              "author": "刘素云老师",
-              "episode": 5,
-              "num": "PC-028-0005"
-            },
-            {
-              "id": 107,
-              "title": "釋迦所以興出世 唯說彌陀本願海-第6集",
-              "video": "PC-028-0006",
-              "audio": "",
-              "cover": "",
-              "lecture_time": "2024-08-02",
-              "update_time": 1722599503,
-              "author": "刘素云老师",
-              "episode": 6,
-              "num": "PC-028-0006"
-            },
-            {
-              "id": 108,
-              "title": "釋迦所以興出世 唯說彌陀本願海-第7集",
-              "video": "PC-028-0007",
-              "audio": "",
-              "cover": "",
-              "lecture_time": "2024-08-02",
-              "update_time": 1722599503,
-              "author": "刘素云老师",
-              "episode": 7,
-              "num": "PC-028-0007"
+              "num": "56-115-0002"
             }
           ]
         },
@@ -3013,6 +2928,103 @@
               "author": "刘素云老师",
               "episode": 10,
               "num": "PC-021-0010"
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "title": "釋迦所以興出世 唯說彌陀本願海",
+          "total": 7,
+          "album_num": "PC-028",
+          "cover": "https://i.yyii.info/uploads/image/video/album/20221031/69c9f00c18a7d664dc34ea2a698482cd.jpg",
+          "author": "劉素雲老師",
+          "path": [
+            "专题讲演"
+          ],
+          "episodes": [
+            {
+              "id": 102,
+              "title": "釋迦所以興出世 唯說彌陀本願海-第1集",
+              "video": "PC-028-0001",
+              "audio": "",
+              "cover": "",
+              "lecture_time": "2024-08-02",
+              "update_time": 1722599503,
+              "author": "刘素云老师",
+              "episode": 1,
+              "num": "PC-028-0001"
+            },
+            {
+              "id": 103,
+              "title": "釋迦所以興出世 唯說彌陀本願海-第2集",
+              "video": "PC-028-0002",
+              "audio": "",
+              "cover": "",
+              "lecture_time": "2024-08-02",
+              "update_time": 1722599503,
+              "author": "刘素云老师",
+              "episode": 2,
+              "num": "PC-028-0002"
+            },
+            {
+              "id": 104,
+              "title": "釋迦所以興出世 唯說彌陀本願海-第3集",
+              "video": "PC-028-0003",
+              "audio": "",
+              "cover": "",
+              "lecture_time": "2024-08-02",
+              "update_time": 1722599503,
+              "author": "刘素云老师",
+              "episode": 3,
+              "num": "PC-028-0003"
+            },
+            {
+              "id": 105,
+              "title": "釋迦所以興出世 唯說彌陀本願海-第4集",
+              "video": "PC-028-0004",
+              "audio": "",
+              "cover": "",
+              "lecture_time": "2024-08-02",
+              "update_time": 1722599503,
+              "author": "刘素云老师",
+              "episode": 4,
+              "num": "PC-028-0004"
+            },
+            {
+              "id": 106,
+              "title": "釋迦所以興出世 唯說彌陀本願海-第5集",
+              "video": "PC-028-0005",
+              "audio": "",
+              "cover": "",
+              "lecture_time": "2024-08-02",
+              "update_time": 1722599503,
+              "author": "刘素云老师",
+              "episode": 5,
+              "num": "PC-028-0005"
+            },
+            {
+              "id": 107,
+              "title": "釋迦所以興出世 唯說彌陀本願海-第6集",
+              "video": "PC-028-0006",
+              "audio": "",
+              "cover": "",
+              "lecture_time": "2024-08-02",
+              "update_time": 1722599503,
+              "author": "刘素云老师",
+              "episode": 6,
+              "num": "PC-028-0006"
+            },
+            {
+              "id": 108,
+              "title": "釋迦所以興出世 唯說彌陀本願海-第7集",
+              "video": "PC-028-0007",
+              "audio": "",
+              "cover": "",
+              "lecture_time": "2024-08-02",
+              "update_time": 1722599503,
+              "author": "刘素云老师",
+              "episode": 7,
+              "num": "PC-028-0007"
             }
           ]
         },
@@ -3176,7 +3188,7 @@
           "title": "公告",
           "total": 1,
           "album_num": "",
-          "cover": "https://api-tn.ciguang.cc/static/liulaoshi/image/Zen-Buddhist-Book-Series-with-Lotuses.jpg",
+          "cover": "https://m.ciyunfayu.org/uploads/20261203/a239.jpg",
           "author": "劉素雲老師",
           "path": [
             "公告"
@@ -3190,6 +3202,6 @@
   "stats": {
     "categories": 3,
     "albums": 35,
-    "episodes": 225
+    "episodes": 226
   }
 }
