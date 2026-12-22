@@ -1,6 +1,6 @@
 {
   "source": "https://m.xiuliuhe.org/api/",
-  "generated": "2026-12-14T14:42:14",
+  "generated": "2026-12-21T14:41:41",
   "categories": [
     {
       "id": 1,
@@ -9,6 +9,2072 @@
         "无量寿经"
       ],
       "albums": [
+        {
+          "id": 2,
+          "title": "《無量壽經》複講第二回",
+          "total": 100,
+          "album_num": "",
+          "cover": "https://i.yyii.info/uploads/image/video/album/20210126/537ea91ea9442112e5766c3f42854853.jpg",
+          "author": "劉素雲老師",
+          "path": [
+            "无量寿经"
+          ],
+          "episodes": [
+            {
+              "id": 314,
+              "title": "《無量壽經》複講第二回－第1集",
+              "video": "PC-011-0001",
+              "audio": "PC-011-0001",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 1,
+              "num": "PC-011-0001"
+            },
+            {
+              "id": 315,
+              "title": "《無量壽經》複講第二回－第2集",
+              "video": "PC-011-0002",
+              "audio": "PC-011-0002",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 2,
+              "num": "PC-011-0002"
+            },
+            {
+              "id": 316,
+              "title": "《無量壽經》複講第二回－第3集",
+              "video": "PC-011-0003",
+              "audio": "PC-011-0003",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 3,
+              "num": "PC-011-0003"
+            },
+            {
+              "id": 317,
+              "title": "《無量壽經》複講第二回－第4集",
+              "video": "PC-011-0004",
+              "audio": "PC-011-0004",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 4,
+              "num": "PC-011-0004"
+            },
+            {
+              "id": 318,
+              "title": "《無量壽經》複講第二回－第5集",
+              "video": "PC-011-0005",
+              "audio": "PC-011-0005",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 5,
+              "num": "PC-011-0005"
+            },
+            {
+              "id": 319,
+              "title": "《無量壽經》複講第二回－第6集",
+              "video": "PC-011-0006",
+              "audio": "PC-011-0006",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 6,
+              "num": "PC-011-0006"
+            },
+            {
+              "id": 320,
+              "title": "《無量壽經》複講第二回－第7集",
+              "video": "PC-011-0007",
+              "audio": "PC-011-0007",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 7,
+              "num": "PC-011-0007"
+            },
+            {
+              "id": 321,
+              "title": "《無量壽經》複講第二回－第8集",
+              "video": "PC-011-0008",
+              "audio": "PC-011-0008",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 8,
+              "num": "PC-011-0008"
+            },
+            {
+              "id": 322,
+              "title": "《無量壽經》複講第二回－第9集",
+              "video": "PC-011-0009",
+              "audio": "PC-011-0009",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 9,
+              "num": "PC-011-0009"
+            },
+            {
+              "id": 323,
+              "title": "《無量壽經》複講第二回－第10集",
+              "video": "PC-011-0010",
+              "audio": "PC-011-0010",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 10,
+              "num": "PC-011-0010"
+            },
+            {
+              "id": 324,
+              "title": "《無量壽經》複講第二回－第11集",
+              "video": "PC-011-0011",
+              "audio": "PC-011-0011",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 11,
+              "num": "PC-011-0011"
+            },
+            {
+              "id": 325,
+              "title": "《無量壽經》複講第二回－第12集",
+              "video": "PC-011-0012",
+              "audio": "PC-011-0012",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 12,
+              "num": "PC-011-0012"
+            },
+            {
+              "id": 326,
+              "title": "《無量壽經》複講第二回－第13集",
+              "video": "PC-011-0013",
+              "audio": "PC-011-0013",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 13,
+              "num": "PC-011-0013"
+            },
+            {
+              "id": 327,
+              "title": "《無量壽經》複講第二回－第14集",
+              "video": "PC-011-0014",
+              "audio": "PC-011-0014",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 14,
+              "num": "PC-011-0014"
+            },
+            {
+              "id": 328,
+              "title": "《無量壽經》複講第二回－第15集",
+              "video": "PC-011-0015",
+              "audio": "PC-011-0015",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 15,
+              "num": "PC-011-0015"
+            },
+            {
+              "id": 329,
+              "title": "《無量壽經》複講第二回－第16集",
+              "video": "PC-011-0016",
+              "audio": "PC-011-0016",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 16,
+              "num": "PC-011-0016"
+            },
+            {
+              "id": 330,
+              "title": "《無量壽經》複講第二回－第17集",
+              "video": "PC-011-0017",
+              "audio": "PC-011-0017",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 17,
+              "num": "PC-011-0017"
+            },
+            {
+              "id": 331,
+              "title": "《無量壽經》複講第二回－第18集",
+              "video": "PC-011-0018",
+              "audio": "PC-011-0018",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 18,
+              "num": "PC-011-0018"
+            },
+            {
+              "id": 332,
+              "title": "《無量壽經》複講第二回－第19集",
+              "video": "PC-011-0019",
+              "audio": "PC-011-0019",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 19,
+              "num": "PC-011-0019"
+            },
+            {
+              "id": 333,
+              "title": "《無量壽經》複講第二回－第20集",
+              "video": "PC-011-0020",
+              "audio": "PC-011-0020",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 20,
+              "num": "PC-011-0020"
+            },
+            {
+              "id": 334,
+              "title": "《無量壽經》複講第二回－第21集",
+              "video": "PC-011-0021",
+              "audio": "PC-011-0021",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 21,
+              "num": "PC-011-0021"
+            },
+            {
+              "id": 335,
+              "title": "《無量壽經》複講第二回－第22集",
+              "video": "PC-011-0022",
+              "audio": "PC-011-0022",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 22,
+              "num": "PC-011-0022"
+            },
+            {
+              "id": 336,
+              "title": "《無量壽經》複講第二回－第23集",
+              "video": "PC-011-0023",
+              "audio": "PC-011-0023",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 23,
+              "num": "PC-011-0023"
+            },
+            {
+              "id": 337,
+              "title": "《無量壽經》複講第二回－第24集",
+              "video": "PC-011-0024",
+              "audio": "PC-011-0024",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 24,
+              "num": "PC-011-0024"
+            },
+            {
+              "id": 338,
+              "title": "《無量壽經》複講第二回－第25集",
+              "video": "PC-011-0025",
+              "audio": "PC-011-0025",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 25,
+              "num": "PC-011-0025"
+            },
+            {
+              "id": 339,
+              "title": "《無量壽經》複講第二回－第26集",
+              "video": "PC-011-0026",
+              "audio": "PC-011-0026",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 26,
+              "num": "PC-011-0026"
+            },
+            {
+              "id": 340,
+              "title": "《無量壽經》複講第二回－第27集",
+              "video": "PC-011-0027",
+              "audio": "PC-011-0027",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 27,
+              "num": "PC-011-0027"
+            },
+            {
+              "id": 341,
+              "title": "《無量壽經》複講第二回－第28集",
+              "video": "PC-011-0028",
+              "audio": "PC-011-0028",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 28,
+              "num": "PC-011-0028"
+            },
+            {
+              "id": 342,
+              "title": "《無量壽經》複講第二回－第29集",
+              "video": "PC-011-0029",
+              "audio": "PC-011-0029",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 29,
+              "num": "PC-011-0029"
+            },
+            {
+              "id": 343,
+              "title": "《無量壽經》複講第二回－第30集",
+              "video": "PC-011-0030",
+              "audio": "PC-011-0030",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 30,
+              "num": "PC-011-0030"
+            },
+            {
+              "id": 344,
+              "title": "《無量壽經》複講第二回－第31集",
+              "video": "PC-011-0031",
+              "audio": "PC-011-0031",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 31,
+              "num": "PC-011-0031"
+            },
+            {
+              "id": 345,
+              "title": "《無量壽經》複講第二回－第32集",
+              "video": "PC-011-0032",
+              "audio": "PC-011-0032",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 32,
+              "num": "PC-011-0032"
+            },
+            {
+              "id": 346,
+              "title": "《無量壽經》複講第二回－第33集",
+              "video": "PC-011-0033",
+              "audio": "PC-011-0033",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 33,
+              "num": "PC-011-0033"
+            },
+            {
+              "id": 347,
+              "title": "《無量壽經》複講第二回－第34集",
+              "video": "PC-011-0034",
+              "audio": "PC-011-0034",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 34,
+              "num": "PC-011-0034"
+            },
+            {
+              "id": 348,
+              "title": "《無量壽經》複講第二回－第35集",
+              "video": "PC-011-0035",
+              "audio": "PC-011-0035",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 35,
+              "num": "PC-011-0035"
+            },
+            {
+              "id": 349,
+              "title": "《無量壽經》複講第二回－第36集",
+              "video": "PC-011-0036",
+              "audio": "PC-011-0036",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 36,
+              "num": "PC-011-0036"
+            },
+            {
+              "id": 350,
+              "title": "《無量壽經》複講第二回－第37集",
+              "video": "PC-011-0037",
+              "audio": "PC-011-0037",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 37,
+              "num": "PC-011-0037"
+            },
+            {
+              "id": 351,
+              "title": "《無量壽經》複講第二回－第38集",
+              "video": "PC-011-0038",
+              "audio": "PC-011-0038",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 38,
+              "num": "PC-011-0038"
+            },
+            {
+              "id": 352,
+              "title": "《無量壽經》複講第二回－第39集",
+              "video": "PC-011-0039",
+              "audio": "PC-011-0039",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 39,
+              "num": "PC-011-0039"
+            },
+            {
+              "id": 353,
+              "title": "《無量壽經》複講第二回－第40集",
+              "video": "PC-011-0040",
+              "audio": "PC-011-0040",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 40,
+              "num": "PC-011-0040"
+            },
+            {
+              "id": 354,
+              "title": "《無量壽經》複講第二回－第41集",
+              "video": "PC-011-0041",
+              "audio": "PC-011-0041",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 41,
+              "num": "PC-011-0041"
+            },
+            {
+              "id": 355,
+              "title": "《無量壽經》複講第二回－第42集",
+              "video": "PC-011-0042",
+              "audio": "PC-011-0042",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 42,
+              "num": "PC-011-0042"
+            },
+            {
+              "id": 356,
+              "title": "《無量壽經》複講第二回－第43集",
+              "video": "PC-011-0043",
+              "audio": "PC-011-0043",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 43,
+              "num": "PC-011-0043"
+            },
+            {
+              "id": 357,
+              "title": "《無量壽經》複講第二回－第44集",
+              "video": "PC-011-0044",
+              "audio": "PC-011-0044",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 44,
+              "num": "PC-011-0044"
+            },
+            {
+              "id": 358,
+              "title": "《無量壽經》複講第二回－第45集",
+              "video": "PC-011-0045",
+              "audio": "PC-011-0045",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 45,
+              "num": "PC-011-0045"
+            },
+            {
+              "id": 359,
+              "title": "《無量壽經》複講第二回－第46集",
+              "video": "PC-011-0046",
+              "audio": "PC-011-0046",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 46,
+              "num": "PC-011-0046"
+            },
+            {
+              "id": 360,
+              "title": "《無量壽經》複講第二回－第47集",
+              "video": "PC-011-0047",
+              "audio": "PC-011-0047",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 47,
+              "num": "PC-011-0047"
+            },
+            {
+              "id": 361,
+              "title": "《無量壽經》複講第二回－第48集",
+              "video": "PC-011-0048",
+              "audio": "PC-011-0048",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 48,
+              "num": "PC-011-0048"
+            },
+            {
+              "id": 362,
+              "title": "《無量壽經》複講第二回－第49集",
+              "video": "PC-011-0049",
+              "audio": "PC-011-0049",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 49,
+              "num": "PC-011-0049"
+            },
+            {
+              "id": 363,
+              "title": "《無量壽經》複講第二回－第50集",
+              "video": "PC-011-0050",
+              "audio": "PC-011-0050",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 50,
+              "num": "PC-011-0050"
+            },
+            {
+              "id": 364,
+              "title": "《無量壽經》複講第二回－第51集",
+              "video": "PC-011-0051",
+              "audio": "PC-011-0051",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 51,
+              "num": "PC-011-0051"
+            },
+            {
+              "id": 365,
+              "title": "《無量壽經》複講第二回－第52集",
+              "video": "PC-011-0052",
+              "audio": "PC-011-0052",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 52,
+              "num": "PC-011-0052"
+            },
+            {
+              "id": 366,
+              "title": "《無量壽經》複講第二回－第53集",
+              "video": "PC-011-0053",
+              "audio": "PC-011-0053",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 53,
+              "num": "PC-011-0053"
+            },
+            {
+              "id": 367,
+              "title": "《無量壽經》複講第二回－第54集",
+              "video": "PC-011-0054",
+              "audio": "PC-011-0054",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 54,
+              "num": "PC-011-0054"
+            },
+            {
+              "id": 368,
+              "title": "《無量壽經》複講第二回－第55集",
+              "video": "PC-011-0055",
+              "audio": "PC-011-0055",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 55,
+              "num": "PC-011-0055"
+            },
+            {
+              "id": 369,
+              "title": "《無量壽經》複講第二回－第56集",
+              "video": "PC-011-0056",
+              "audio": "PC-011-0056",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 56,
+              "num": "PC-011-0056"
+            },
+            {
+              "id": 370,
+              "title": "《無量壽經》複講第二回－第57集",
+              "video": "PC-011-0057",
+              "audio": "PC-011-0057",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 57,
+              "num": "PC-011-0057"
+            },
+            {
+              "id": 371,
+              "title": "《無量壽經》複講第二回－第58集",
+              "video": "PC-011-0058",
+              "audio": "PC-011-0058",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 58,
+              "num": "PC-011-0058"
+            },
+            {
+              "id": 372,
+              "title": "《無量壽經》複講第二回－第59集",
+              "video": "PC-011-0059",
+              "audio": "PC-011-0059",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 59,
+              "num": "PC-011-0059"
+            },
+            {
+              "id": 373,
+              "title": "《無量壽經》複講第二回－第60集",
+              "video": "PC-011-0060",
+              "audio": "PC-011-0060",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 60,
+              "num": "PC-011-0060"
+            },
+            {
+              "id": 374,
+              "title": "《無量壽經》複講第二回－第61集",
+              "video": "PC-011-0061",
+              "audio": "PC-011-0061",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 61,
+              "num": "PC-011-0061"
+            },
+            {
+              "id": 375,
+              "title": "《無量壽經》複講第二回－第62集",
+              "video": "PC-011-0062",
+              "audio": "PC-011-0062",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 62,
+              "num": "PC-011-0062"
+            },
+            {
+              "id": 376,
+              "title": "《無量壽經》複講第二回－第63集",
+              "video": "PC-011-0063",
+              "audio": "PC-011-0063",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 63,
+              "num": "PC-011-0063"
+            },
+            {
+              "id": 377,
+              "title": "《無量壽經》複講第二回－第64集",
+              "video": "PC-011-0064",
+              "audio": "PC-011-0064",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 64,
+              "num": "PC-011-0064"
+            },
+            {
+              "id": 378,
+              "title": "《無量壽經》複講第二回－第65集",
+              "video": "PC-011-0065",
+              "audio": "PC-011-0065",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 65,
+              "num": "PC-011-0065"
+            },
+            {
+              "id": 379,
+              "title": "《無量壽經》複講第二回－第66集",
+              "video": "PC-011-0066",
+              "audio": "PC-011-0066",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 66,
+              "num": "PC-011-0066"
+            },
+            {
+              "id": 380,
+              "title": "《無量壽經》複講第二回－第67集",
+              "video": "PC-011-0067",
+              "audio": "PC-011-0067",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 67,
+              "num": "PC-011-0067"
+            },
+            {
+              "id": 381,
+              "title": "《無量壽經》複講第二回－第68集",
+              "video": "PC-011-0068",
+              "audio": "PC-011-0068",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 68,
+              "num": "PC-011-0068"
+            },
+            {
+              "id": 382,
+              "title": "《無量壽經》複講第二回－第69集",
+              "video": "PC-011-0069",
+              "audio": "PC-011-0069",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 69,
+              "num": "PC-011-0069"
+            },
+            {
+              "id": 383,
+              "title": "《無量壽經》複講第二回－第70集",
+              "video": "PC-011-0070",
+              "audio": "PC-011-0070",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 70,
+              "num": "PC-011-0070"
+            },
+            {
+              "id": 384,
+              "title": "《無量壽經》複講第二回－第71集",
+              "video": "PC-011-0071",
+              "audio": "PC-011-0071",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 71,
+              "num": "PC-011-0071"
+            },
+            {
+              "id": 385,
+              "title": "《無量壽經》複講第二回－第72集",
+              "video": "PC-011-0072",
+              "audio": "PC-011-0072",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 72,
+              "num": "PC-011-0072"
+            },
+            {
+              "id": 386,
+              "title": "《無量壽經》複講第二回－第73集",
+              "video": "PC-011-0073",
+              "audio": "PC-011-0073",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 73,
+              "num": "PC-011-0073"
+            },
+            {
+              "id": 387,
+              "title": "《無量壽經》複講第二回－第74集",
+              "video": "PC-011-0074",
+              "audio": "PC-011-0074",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 74,
+              "num": "PC-011-0074"
+            },
+            {
+              "id": 388,
+              "title": "《無量壽經》複講第二回－第75集",
+              "video": "PC-011-0075",
+              "audio": "PC-011-0075",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 75,
+              "num": "PC-011-0075"
+            },
+            {
+              "id": 389,
+              "title": "《無量壽經》複講第二回－第76集",
+              "video": "PC-011-0076",
+              "audio": "PC-011-0076",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 76,
+              "num": "PC-011-0076"
+            },
+            {
+              "id": 390,
+              "title": "《無量壽經》複講第二回－第77集",
+              "video": "PC-011-0077",
+              "audio": "PC-011-0077",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 77,
+              "num": "PC-011-0077"
+            },
+            {
+              "id": 391,
+              "title": "《無量壽經》複講第二回－第78集",
+              "video": "PC-011-0078",
+              "audio": "PC-011-0078",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 78,
+              "num": "PC-011-0078"
+            },
+            {
+              "id": 392,
+              "title": "《無量壽經》複講第二回－第79集",
+              "video": "PC-011-0079",
+              "audio": "PC-011-0079",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 79,
+              "num": "PC-011-0079"
+            },
+            {
+              "id": 393,
+              "title": "《無量壽經》複講第二回－第80集",
+              "video": "PC-011-0080",
+              "audio": "PC-011-0080",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 80,
+              "num": "PC-011-0080"
+            },
+            {
+              "id": 394,
+              "title": "《無量壽經》複講第二回－第81集",
+              "video": "PC-011-0081",
+              "audio": "PC-011-0081",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 81,
+              "num": "PC-011-0081"
+            },
+            {
+              "id": 395,
+              "title": "《無量壽經》複講第二回－第82集",
+              "video": "PC-011-0082",
+              "audio": "PC-011-0082",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 82,
+              "num": "PC-011-0082"
+            },
+            {
+              "id": 396,
+              "title": "《無量壽經》複講第二回－第83集",
+              "video": "PC-011-0083",
+              "audio": "PC-011-0083",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 83,
+              "num": "PC-011-0083"
+            },
+            {
+              "id": 397,
+              "title": "《無量壽經》複講第二回－第84集",
+              "video": "PC-011-0084",
+              "audio": "PC-011-0084",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 84,
+              "num": "PC-011-0084"
+            },
+            {
+              "id": 398,
+              "title": "《無量壽經》複講第二回－第85集",
+              "video": "PC-011-0085",
+              "audio": "PC-011-0085",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 85,
+              "num": "PC-011-0085"
+            },
+            {
+              "id": 399,
+              "title": "《無量壽經》複講第二回－第86集",
+              "video": "PC-011-0086",
+              "audio": "PC-011-0086",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 86,
+              "num": "PC-011-0086"
+            },
+            {
+              "id": 400,
+              "title": "《無量壽經》複講第二回－第87集",
+              "video": "PC-011-0087",
+              "audio": "PC-011-0087",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 87,
+              "num": "PC-011-0087"
+            },
+            {
+              "id": 401,
+              "title": "《無量壽經》複講第二回－第88集",
+              "video": "PC-011-0088",
+              "audio": "PC-011-0088",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 88,
+              "num": "PC-011-0088"
+            },
+            {
+              "id": 402,
+              "title": "《無量壽經》複講第二回－第89集",
+              "video": "PC-011-0089",
+              "audio": "PC-011-0089",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 89,
+              "num": "PC-011-0089"
+            },
+            {
+              "id": 403,
+              "title": "《無量壽經》複講第二回－第90集",
+              "video": "PC-011-0090",
+              "audio": "PC-011-0090",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 90,
+              "num": "PC-011-0090"
+            },
+            {
+              "id": 404,
+              "title": "《無量壽經》複講第二回－第91集",
+              "video": "PC-011-0091",
+              "audio": "PC-011-0091",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 91,
+              "num": "PC-011-0091"
+            },
+            {
+              "id": 405,
+              "title": "《無量壽經》複講第二回－第92集",
+              "video": "PC-011-0092",
+              "audio": "PC-011-0092",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 92,
+              "num": "PC-011-0092"
+            },
+            {
+              "id": 406,
+              "title": "《無量壽經》複講第二回－第93集",
+              "video": "PC-011-0093",
+              "audio": "PC-011-0093",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 93,
+              "num": "PC-011-0093"
+            },
+            {
+              "id": 407,
+              "title": "《無量壽經》複講第二回－第94集",
+              "video": "PC-011-0094",
+              "audio": "PC-011-0094",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 94,
+              "num": "PC-011-0094"
+            },
+            {
+              "id": 408,
+              "title": "《無量壽經》複講第二回－第95集",
+              "video": "PC-011-0095",
+              "audio": "PC-011-0095",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 95,
+              "num": "PC-011-0095"
+            },
+            {
+              "id": 409,
+              "title": "《無量壽經》複講第二回－第96集",
+              "video": "PC-011-0096",
+              "audio": "PC-011-0096",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 96,
+              "num": "PC-011-0096"
+            },
+            {
+              "id": 410,
+              "title": "《無量壽經》複講第二回－第97集",
+              "video": "PC-011-0097",
+              "audio": "PC-011-0097",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 97,
+              "num": "PC-011-0097"
+            },
+            {
+              "id": 411,
+              "title": "《無量壽經》複講第二回－第98集",
+              "video": "PC-011-0098",
+              "audio": "PC-011-0098",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 98,
+              "num": "PC-011-0098"
+            },
+            {
+              "id": 412,
+              "title": "《無量壽經》複講第二回－第99集",
+              "video": "PC-011-0099",
+              "audio": "PC-011-0099",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 99,
+              "num": "PC-011-0099"
+            },
+            {
+              "id": 413,
+              "title": "《無量壽經》複講第二回－第100集",
+              "video": "PC-011-0100",
+              "audio": "PC-011-0100",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 100,
+              "num": "PC-011-0100"
+            }
+          ]
+        },
+        {
+          "id": 1,
+          "title": "《無量壽經》複講第一回",
+          "total": 70,
+          "album_num": "",
+          "cover": "https://i.yyii.info/uploads/image/video/album/20231106/aa080c0c2ab45ada23c786afe29bca19.jpg",
+          "author": "劉素雲老師",
+          "path": [
+            "无量寿经"
+          ],
+          "episodes": [
+            {
+              "id": 244,
+              "title": "《無量壽經》複講第一回－第1集",
+              "video": "56-214-0001",
+              "audio": "56-214-0001",
+              "cover": null,
+              "lecture_time": "2018-03-12",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 1,
+              "num": "56-214-0001"
+            },
+            {
+              "id": 245,
+              "title": "《無量壽經》複講第一回－第2集",
+              "video": "56-214-0002",
+              "audio": "56-214-0002",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 2,
+              "num": "56-214-0002"
+            },
+            {
+              "id": 246,
+              "title": "《無量壽經》複講第一回－第3集",
+              "video": "56-214-0003",
+              "audio": "56-214-0003",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 3,
+              "num": "56-214-0003"
+            },
+            {
+              "id": 247,
+              "title": "《無量壽經》複講第一回－第4集",
+              "video": "56-214-0004",
+              "audio": "56-214-0004",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 4,
+              "num": "56-214-0004"
+            },
+            {
+              "id": 248,
+              "title": "《無量壽經》複講第一回－第5集",
+              "video": "56-214-0005",
+              "audio": "56-214-0005",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 5,
+              "num": "56-214-0005"
+            },
+            {
+              "id": 249,
+              "title": "《無量壽經》複講第一回－第6集",
+              "video": "56-214-0006",
+              "audio": "56-214-0006",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 6,
+              "num": "56-214-0006"
+            },
+            {
+              "id": 250,
+              "title": "《無量壽經》複講第一回－第7集",
+              "video": "56-214-0007",
+              "audio": "56-214-0007",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 7,
+              "num": "56-214-0007"
+            },
+            {
+              "id": 251,
+              "title": "《無量壽經》複講第一回－第8集",
+              "video": "56-214-0008",
+              "audio": "56-214-0008",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 8,
+              "num": "56-214-0008"
+            },
+            {
+              "id": 252,
+              "title": "《無量壽經》複講第一回－第9集",
+              "video": "56-214-0009",
+              "audio": "56-214-0009",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 9,
+              "num": "56-214-0009"
+            },
+            {
+              "id": 253,
+              "title": "《無量壽經》複講第一回－第10集",
+              "video": "56-214-0010",
+              "audio": "56-214-0010",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 10,
+              "num": "56-214-0010"
+            },
+            {
+              "id": 254,
+              "title": "《無量壽經》複講第一回－第11集",
+              "video": "56-214-0011",
+              "audio": "56-214-0011",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 11,
+              "num": "56-214-0011"
+            },
+            {
+              "id": 255,
+              "title": "《無量壽經》複講第一回－第12集",
+              "video": "56-214-0012",
+              "audio": "56-214-0012",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 12,
+              "num": "56-214-0012"
+            },
+            {
+              "id": 256,
+              "title": "《無量壽經》複講第一回－第13集",
+              "video": "56-214-0013",
+              "audio": "56-214-0013",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 13,
+              "num": "56-214-0013"
+            },
+            {
+              "id": 257,
+              "title": "《無量壽經》複講第一回－第14集",
+              "video": "56-214-0014",
+              "audio": "56-214-0014",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 14,
+              "num": "56-214-0014"
+            },
+            {
+              "id": 258,
+              "title": "《無量壽經》複講第一回－第15集",
+              "video": "56-214-0015",
+              "audio": "56-214-0015",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 15,
+              "num": "56-214-0015"
+            },
+            {
+              "id": 259,
+              "title": "《無量壽經》複講第一回－第16集",
+              "video": "56-214-0016",
+              "audio": "56-214-0016",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 16,
+              "num": "56-214-0016"
+            },
+            {
+              "id": 260,
+              "title": "《無量壽經》複講第一回－第17集",
+              "video": "56-214-0017",
+              "audio": "56-214-0017",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 17,
+              "num": "56-214-0017"
+            },
+            {
+              "id": 261,
+              "title": "《無量壽經》複講第一回－第18集",
+              "video": "56-214-0018",
+              "audio": "56-214-0018",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 18,
+              "num": "56-214-0018"
+            },
+            {
+              "id": 262,
+              "title": "《無量壽經》複講第一回－第19集",
+              "video": "56-214-0019",
+              "audio": "56-214-0019",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 19,
+              "num": "56-214-0019"
+            },
+            {
+              "id": 263,
+              "title": "《無量壽經》複講第一回－第20集",
+              "video": "56-214-0020",
+              "audio": "56-214-0020",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 20,
+              "num": "56-214-0020"
+            },
+            {
+              "id": 264,
+              "title": "《無量壽經》複講第一回－第21集",
+              "video": "56-214-0021",
+              "audio": "56-214-0021",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 21,
+              "num": "56-214-0021"
+            },
+            {
+              "id": 265,
+              "title": "《無量壽經》複講第一回－第22集",
+              "video": "56-214-0022",
+              "audio": "56-214-0022",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 22,
+              "num": "56-214-0022"
+            },
+            {
+              "id": 266,
+              "title": "《無量壽經》複講第一回－第23集",
+              "video": "56-214-0023",
+              "audio": "56-214-0023",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 23,
+              "num": "56-214-0023"
+            },
+            {
+              "id": 267,
+              "title": "《無量壽經》複講第一回－第24集",
+              "video": "56-214-0024",
+              "audio": "56-214-0024",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 24,
+              "num": "56-214-0024"
+            },
+            {
+              "id": 268,
+              "title": "《無量壽經》複講第一回－第25集",
+              "video": "56-214-0025",
+              "audio": "56-214-0025",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 25,
+              "num": "56-214-0025"
+            },
+            {
+              "id": 269,
+              "title": "《無量壽經》複講第一回－第26集",
+              "video": "56-214-0026",
+              "audio": "56-214-0026",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 26,
+              "num": "56-214-0026"
+            },
+            {
+              "id": 270,
+              "title": "《無量壽經》複講第一回－第27集",
+              "video": "56-214-0027",
+              "audio": "56-214-0027",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 27,
+              "num": "56-214-0027"
+            },
+            {
+              "id": 271,
+              "title": "《無量壽經》複講第一回－第28集",
+              "video": "56-214-0028",
+              "audio": "56-214-0028",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 28,
+              "num": "56-214-0028"
+            },
+            {
+              "id": 272,
+              "title": "《無量壽經》複講第一回－第29集",
+              "video": "56-214-0029",
+              "audio": "56-214-0029",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 29,
+              "num": "56-214-0029"
+            },
+            {
+              "id": 273,
+              "title": "《無量壽經》複講第一回－第30集",
+              "video": "56-214-0030",
+              "audio": "56-214-0030",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 30,
+              "num": "56-214-0030"
+            },
+            {
+              "id": 274,
+              "title": "《無量壽經》複講第一回－第31集",
+              "video": "56-214-0031",
+              "audio": "56-214-0031",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 31,
+              "num": "56-214-0031"
+            },
+            {
+              "id": 275,
+              "title": "《無量壽經》複講第一回－第32集",
+              "video": "56-214-0032",
+              "audio": "56-214-0032",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 32,
+              "num": "56-214-0032"
+            },
+            {
+              "id": 276,
+              "title": "《無量壽經》複講第一回－第33集",
+              "video": "56-214-0033",
+              "audio": "56-214-0033",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 33,
+              "num": "56-214-0033"
+            },
+            {
+              "id": 277,
+              "title": "《無量壽經》複講第一回－第34集",
+              "video": "56-214-0034",
+              "audio": "56-214-0034",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 34,
+              "num": "56-214-0034"
+            },
+            {
+              "id": 278,
+              "title": "《無量壽經》複講第一回－第35集",
+              "video": "56-214-0035",
+              "audio": "56-214-0035",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 35,
+              "num": "56-214-0035"
+            },
+            {
+              "id": 279,
+              "title": "《無量壽經》複講第一回－第36集",
+              "video": "56-214-0036",
+              "audio": "56-214-0036",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 36,
+              "num": "56-214-0036"
+            },
+            {
+              "id": 280,
+              "title": "《無量壽經》複講第一回－第37集",
+              "video": "56-214-0037",
+              "audio": "56-214-0037",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 37,
+              "num": "56-214-0037"
+            },
+            {
+              "id": 281,
+              "title": "《無量壽經》複講第一回－第38集",
+              "video": "56-214-0038",
+              "audio": "56-214-0038",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 38,
+              "num": "56-214-0038"
+            },
+            {
+              "id": 282,
+              "title": "《無量壽經》複講第一回－第39集",
+              "video": "56-214-0039",
+              "audio": "56-214-0039",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 39,
+              "num": "56-214-0039"
+            },
+            {
+              "id": 283,
+              "title": "《無量壽經》複講第一回－第40集",
+              "video": "56-214-0040",
+              "audio": "56-214-0040",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 40,
+              "num": "56-214-0040"
+            },
+            {
+              "id": 284,
+              "title": "《無量壽經》複講第一回－第41集",
+              "video": "56-214-0041",
+              "audio": "56-214-0041",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 41,
+              "num": "56-214-0041"
+            },
+            {
+              "id": 285,
+              "title": "《無量壽經》複講第一回－第42集",
+              "video": "56-214-0042",
+              "audio": "56-214-0042",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 42,
+              "num": "56-214-0042"
+            },
+            {
+              "id": 286,
+              "title": "《無量壽經》複講第一回－第43集",
+              "video": "56-214-0043",
+              "audio": "56-214-0043",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 43,
+              "num": "56-214-0043"
+            },
+            {
+              "id": 287,
+              "title": "《無量壽經》複講第一回－第44集",
+              "video": "56-214-0044",
+              "audio": "56-214-0044",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 44,
+              "num": "56-214-0044"
+            },
+            {
+              "id": 288,
+              "title": "《無量壽經》複講第一回－第45集",
+              "video": "56-214-0045",
+              "audio": "56-214-0045",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 45,
+              "num": "56-214-0045"
+            },
+            {
+              "id": 289,
+              "title": "《無量壽經》複講第一回－第46集",
+              "video": "56-214-0046",
+              "audio": "56-214-0046",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 46,
+              "num": "56-214-0046"
+            },
+            {
+              "id": 290,
+              "title": "《無量壽經》複講第一回－第47集",
+              "video": "56-214-0047",
+              "audio": "56-214-0047",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 47,
+              "num": "56-214-0047"
+            },
+            {
+              "id": 291,
+              "title": "《無量壽經》複講第一回－第48集",
+              "video": "56-214-0048",
+              "audio": "56-214-0048",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 48,
+              "num": "56-214-0048"
+            },
+            {
+              "id": 292,
+              "title": "《無量壽經》複講第一回－第49集",
+              "video": "56-214-0049",
+              "audio": "56-214-0049",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 49,
+              "num": "56-214-0049"
+            },
+            {
+              "id": 293,
+              "title": "《無量壽經》複講第一回－第50集",
+              "video": "56-214-0050",
+              "audio": "56-214-0050",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 50,
+              "num": "56-214-0050"
+            },
+            {
+              "id": 294,
+              "title": "《無量壽經》複講第一回－第51集",
+              "video": "56-214-0051",
+              "audio": "56-214-0051",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 51,
+              "num": "56-214-0051"
+            },
+            {
+              "id": 295,
+              "title": "《無量壽經》複講第一回－第52集",
+              "video": "56-214-0052",
+              "audio": "56-214-0052",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 52,
+              "num": "56-214-0052"
+            },
+            {
+              "id": 296,
+              "title": "《無量壽經》複講第一回－第53集",
+              "video": "56-214-0053",
+              "audio": "56-214-0053",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 53,
+              "num": "56-214-0053"
+            },
+            {
+              "id": 297,
+              "title": "《無量壽經》複講第一回－第54集",
+              "video": "56-214-0054",
+              "audio": "56-214-0054",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 54,
+              "num": "56-214-0054"
+            },
+            {
+              "id": 298,
+              "title": "《無量壽經》複講第一回－第55集",
+              "video": "56-214-0055",
+              "audio": "56-214-0055",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 55,
+              "num": "56-214-0055"
+            },
+            {
+              "id": 299,
+              "title": "《無量壽經》複講第一回－第56集",
+              "video": "56-214-0056",
+              "audio": "56-214-0056",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 56,
+              "num": "56-214-0056"
+            },
+            {
+              "id": 300,
+              "title": "《無量壽經》複講第一回－第57集",
+              "video": "56-214-0057",
+              "audio": "56-214-0057",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 57,
+              "num": "56-214-0057"
+            },
+            {
+              "id": 301,
+              "title": "《無量壽經》複講第一回－第58集",
+              "video": "56-214-0058",
+              "audio": "56-214-0058",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 58,
+              "num": "56-214-0058"
+            },
+            {
+              "id": 302,
+              "title": "《無量壽經》複講第一回－第59集",
+              "video": "56-214-0059",
+              "audio": "56-214-0059",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 59,
+              "num": "56-214-0059"
+            },
+            {
+              "id": 303,
+              "title": "《無量壽經》複講第一回－第60集",
+              "video": "56-214-0060",
+              "audio": "56-214-0060",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 60,
+              "num": "56-214-0060"
+            },
+            {
+              "id": 304,
+              "title": "《無量壽經》複講第一回－第61集",
+              "video": "56-214-0061",
+              "audio": "56-214-0061",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 61,
+              "num": "56-214-0061"
+            },
+            {
+              "id": 305,
+              "title": "《無量壽經》複講第一回－第62集",
+              "video": "56-214-0062",
+              "audio": "56-214-0062",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 62,
+              "num": "56-214-0062"
+            },
+            {
+              "id": 306,
+              "title": "《無量壽經》複講第一回－第63集",
+              "video": "56-214-0063",
+              "audio": "56-214-0063",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 63,
+              "num": "56-214-0063"
+            },
+            {
+              "id": 307,
+              "title": "《無量壽經》複講第一回－第64集",
+              "video": "56-214-0064",
+              "audio": "56-214-0064",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 64,
+              "num": "56-214-0064"
+            },
+            {
+              "id": 308,
+              "title": "《無量壽經》複講第一回－第65集",
+              "video": "56-214-0065",
+              "audio": "56-214-0065",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 65,
+              "num": "56-214-0065"
+            },
+            {
+              "id": 309,
+              "title": "《無量壽經》複講第一回－第66集",
+              "video": "56-214-0066",
+              "audio": "56-214-0066",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 66,
+              "num": "56-214-0066"
+            },
+            {
+              "id": 310,
+              "title": "《無量壽經》複講第一回－第67集",
+              "video": "56-214-0067",
+              "audio": "56-214-0067",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 67,
+              "num": "56-214-0067"
+            },
+            {
+              "id": 311,
+              "title": "《無量壽經》複講第一回－第68集",
+              "video": "56-214-0068",
+              "audio": "56-214-0068",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 68,
+              "num": "56-214-0068"
+            },
+            {
+              "id": 312,
+              "title": "《無量壽經》複講第一回－第69集",
+              "video": "56-214-0069",
+              "audio": "56-214-0069",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 69,
+              "num": "56-214-0069"
+            },
+            {
+              "id": 313,
+              "title": "《無量壽經》複講第一回－第70集",
+              "video": "56-214-0070",
+              "audio": "56-214-0070",
+              "cover": null,
+              "lecture_time": "1970-01-01",
+              "update_time": null,
+              "author": "劉素雲老師",
+              "episode": 70,
+              "num": "56-214-0070"
+            }
+          ]
+        },
         {
           "id": 5,
           "title": "《無量壽經》複講第三回",
@@ -1113,209 +3179,27 @@
       ],
       "albums": [
         {
-          "id": 34,
-          "title": "菩提之路",
-          "total": 5,
-          "album_num": "56-148",
-          "cover": "https://m.xiuliuhe.org/static/image/56-148.jpg",
+          "id": 38,
+          "title": "中华民族任重道远 拯救世界力挽狂澜",
+          "total": 1,
+          "album_num": "PC-047",
+          "cover": "https://m.ciyunfayu.org/static/image/PC-047.jpg",
           "author": "劉素雲老師",
           "path": [
             "专题讲演"
           ],
           "episodes": [
             {
-              "id": 208,
-              "title": "菩提之路-第1集",
-              "video": "56-148-0001",
+              "id": 238,
+              "title": "中华民族任重道远 拯救世界力挽狂澜-全1集",
+              "video": "PC-047-0001",
               "audio": null,
               "cover": null,
-              "lecture_time": "2025-11-22",
-              "update_time": 1763740800,
+              "lecture_time": "2026-10-18",
+              "update_time": 1792252800,
               "author": "刘素云老师",
               "episode": 1,
-              "num": "56-148-0001"
-            },
-            {
-              "id": 209,
-              "title": "菩提之路-第2集",
-              "video": "56-148-0002",
-              "audio": null,
-              "cover": null,
-              "lecture_time": "2025-11-22",
-              "update_time": 1763740800,
-              "author": "刘素云老师",
-              "episode": 2,
-              "num": "56-148-0002"
-            },
-            {
-              "id": 210,
-              "title": "菩提之路-第3集",
-              "video": "56-148-0003",
-              "audio": null,
-              "cover": null,
-              "lecture_time": "2025-11-22",
-              "update_time": 1763740800,
-              "author": "刘素云老师",
-              "episode": 3,
-              "num": "56-148-0003"
-            },
-            {
-              "id": 211,
-              "title": "菩提之路-第4集",
-              "video": "56-148-0004",
-              "audio": null,
-              "cover": null,
-              "lecture_time": "2025-11-22",
-              "update_time": 1763740800,
-              "author": "刘素云老师",
-              "episode": 4,
-              "num": "56-148-0004"
-            },
-            {
-              "id": 212,
-              "title": "菩提之路-第5集",
-              "video": "56-148-0005",
-              "audio": null,
-              "cover": null,
-              "lecture_time": "2025-11-22",
-              "update_time": 1763740800,
-              "author": "刘素云老师",
-              "episode": 5,
-              "num": "56-148-0005"
-            }
-          ]
-        },
-        {
-          "id": 35,
-          "title": "答疑解難",
-          "total": 2,
-          "album_num": "56-149",
-          "cover": "https://m.xiuliuhe.org/static/image/56-149.jpg",
-          "author": "劉素雲老師",
-          "path": [
-            "专题讲演"
-          ],
-          "episodes": [
-            {
-              "id": 213,
-              "title": "答疑解難-第1集",
-              "video": "56-149-0001",
-              "audio": null,
-              "cover": null,
-              "lecture_time": "2025-11-22",
-              "update_time": 1763740800,
-              "author": "刘素云老师",
-              "episode": 1,
-              "num": "56-149-0001"
-            },
-            {
-              "id": 214,
-              "title": "答疑解難-第2集",
-              "video": "56-149-0002",
-              "audio": null,
-              "cover": null,
-              "lecture_time": "2025-11-22",
-              "update_time": 1763740800,
-              "author": "刘素云老师",
-              "episode": 2,
-              "num": "56-149-0002"
-            }
-          ]
-        },
-        {
-          "id": 36,
-          "title": "極樂歸舟",
-          "total": 7,
-          "album_num": "56-154",
-          "cover": "https://m.xiuliuhe.org/static/image/56-154.jpg",
-          "author": "劉素雲老師",
-          "path": [
-            "专题讲演"
-          ],
-          "episodes": [
-            {
-              "id": 215,
-              "title": "極樂歸舟-第1集",
-              "video": "56-154-0001",
-              "audio": null,
-              "cover": null,
-              "lecture_time": "2025-11-22",
-              "update_time": 1763740800,
-              "author": "刘素云老师",
-              "episode": 1,
-              "num": "56-154-0001"
-            },
-            {
-              "id": 216,
-              "title": "極樂歸舟-第2集",
-              "video": "56-154-0002",
-              "audio": null,
-              "cover": null,
-              "lecture_time": "2025-11-22",
-              "update_time": 1763740800,
-              "author": "刘素云老师",
-              "episode": 2,
-              "num": "56-154-0002"
-            },
-            {
-              "id": 217,
-              "title": "極樂歸舟-第3集",
-              "video": "56-154-0003",
-              "audio": null,
-              "cover": null,
-              "lecture_time": "2025-11-22",
-              "update_time": 1763740800,
-              "author": "刘素云老师",
-              "episode": 3,
-              "num": "56-154-0003"
-            },
-            {
-              "id": 218,
-              "title": "極樂歸舟-第4集",
-              "video": "56-154-0004",
-              "audio": null,
-              "cover": null,
-              "lecture_time": "2025-11-22",
-              "update_time": 1763740800,
-              "author": "刘素云老师",
-              "episode": 4,
-              "num": "56-154-0004"
-            },
-            {
-              "id": 219,
-              "title": "極樂歸舟-第5集",
-              "video": "56-154-0005",
-              "audio": null,
-              "cover": null,
-              "lecture_time": "2025-11-22",
-              "update_time": 1763740800,
-              "author": "刘素云老师",
-              "episode": 5,
-              "num": "56-154-0005"
-            },
-            {
-              "id": 220,
-              "title": "極樂歸舟-第6集",
-              "video": "56-154-0006",
-              "audio": null,
-              "cover": null,
-              "lecture_time": "2025-11-22",
-              "update_time": 1763740800,
-              "author": "刘素云老师",
-              "episode": 6,
-              "num": "56-154-0006"
-            },
-            {
-              "id": 221,
-              "title": "極樂歸舟-第7集",
-              "video": "56-154-0007",
-              "audio": null,
-              "cover": null,
-              "lecture_time": "2025-11-22",
-              "update_time": 1763740800,
-              "author": "刘素云老师",
-              "episode": 7,
-              "num": "56-154-0007"
+              "num": "PC-047-0001"
             }
           ]
         },
@@ -1561,27 +3445,209 @@
           ]
         },
         {
-          "id": 38,
-          "title": "中华民族任重道远 拯救世界力挽狂澜",
-          "total": 1,
-          "album_num": "PC-047",
-          "cover": "https://m.ciyunfayu.org/static/image/PC-047.jpg",
+          "id": 34,
+          "title": "菩提之路",
+          "total": 5,
+          "album_num": "56-148",
+          "cover": "https://m.xiuliuhe.org/static/image/56-148.jpg",
           "author": "劉素雲老師",
           "path": [
             "专题讲演"
           ],
           "episodes": [
             {
-              "id": 238,
-              "title": "中华民族任重道远 拯救世界力挽狂澜-全1集",
-              "video": "PC-047-0001",
+              "id": 208,
+              "title": "菩提之路-第1集",
+              "video": "56-148-0001",
               "audio": null,
               "cover": null,
-              "lecture_time": "2026-10-18",
-              "update_time": 1792252800,
+              "lecture_time": "2025-11-22",
+              "update_time": 1763740800,
               "author": "刘素云老师",
               "episode": 1,
-              "num": "PC-047-0001"
+              "num": "56-148-0001"
+            },
+            {
+              "id": 209,
+              "title": "菩提之路-第2集",
+              "video": "56-148-0002",
+              "audio": null,
+              "cover": null,
+              "lecture_time": "2025-11-22",
+              "update_time": 1763740800,
+              "author": "刘素云老师",
+              "episode": 2,
+              "num": "56-148-0002"
+            },
+            {
+              "id": 210,
+              "title": "菩提之路-第3集",
+              "video": "56-148-0003",
+              "audio": null,
+              "cover": null,
+              "lecture_time": "2025-11-22",
+              "update_time": 1763740800,
+              "author": "刘素云老师",
+              "episode": 3,
+              "num": "56-148-0003"
+            },
+            {
+              "id": 211,
+              "title": "菩提之路-第4集",
+              "video": "56-148-0004",
+              "audio": null,
+              "cover": null,
+              "lecture_time": "2025-11-22",
+              "update_time": 1763740800,
+              "author": "刘素云老师",
+              "episode": 4,
+              "num": "56-148-0004"
+            },
+            {
+              "id": 212,
+              "title": "菩提之路-第5集",
+              "video": "56-148-0005",
+              "audio": null,
+              "cover": null,
+              "lecture_time": "2025-11-22",
+              "update_time": 1763740800,
+              "author": "刘素云老师",
+              "episode": 5,
+              "num": "56-148-0005"
+            }
+          ]
+        },
+        {
+          "id": 35,
+          "title": "答疑解難",
+          "total": 2,
+          "album_num": "56-149",
+          "cover": "https://m.xiuliuhe.org/static/image/56-149.jpg",
+          "author": "劉素雲老師",
+          "path": [
+            "专题讲演"
+          ],
+          "episodes": [
+            {
+              "id": 213,
+              "title": "答疑解難-第1集",
+              "video": "56-149-0001",
+              "audio": null,
+              "cover": null,
+              "lecture_time": "2025-11-22",
+              "update_time": 1763740800,
+              "author": "刘素云老师",
+              "episode": 1,
+              "num": "56-149-0001"
+            },
+            {
+              "id": 214,
+              "title": "答疑解難-第2集",
+              "video": "56-149-0002",
+              "audio": null,
+              "cover": null,
+              "lecture_time": "2025-11-22",
+              "update_time": 1763740800,
+              "author": "刘素云老师",
+              "episode": 2,
+              "num": "56-149-0002"
+            }
+          ]
+        },
+        {
+          "id": 36,
+          "title": "極樂歸舟",
+          "total": 7,
+          "album_num": "56-154",
+          "cover": "https://m.xiuliuhe.org/static/image/56-154.jpg",
+          "author": "劉素雲老師",
+          "path": [
+            "专题讲演"
+          ],
+          "episodes": [
+            {
+              "id": 215,
+              "title": "極樂歸舟-第1集",
+              "video": "56-154-0001",
+              "audio": null,
+              "cover": null,
+              "lecture_time": "2025-11-22",
+              "update_time": 1763740800,
+              "author": "刘素云老师",
+              "episode": 1,
+              "num": "56-154-0001"
+            },
+            {
+              "id": 216,
+              "title": "極樂歸舟-第2集",
+              "video": "56-154-0002",
+              "audio": null,
+              "cover": null,
+              "lecture_time": "2025-11-22",
+              "update_time": 1763740800,
+              "author": "刘素云老师",
+              "episode": 2,
+              "num": "56-154-0002"
+            },
+            {
+              "id": 217,
+              "title": "極樂歸舟-第3集",
+              "video": "56-154-0003",
+              "audio": null,
+              "cover": null,
+              "lecture_time": "2025-11-22",
+              "update_time": 1763740800,
+              "author": "刘素云老师",
+              "episode": 3,
+              "num": "56-154-0003"
+            },
+            {
+              "id": 218,
+              "title": "極樂歸舟-第4集",
+              "video": "56-154-0004",
+              "audio": null,
+              "cover": null,
+              "lecture_time": "2025-11-22",
+              "update_time": 1763740800,
+              "author": "刘素云老师",
+              "episode": 4,
+              "num": "56-154-0004"
+            },
+            {
+              "id": 219,
+              "title": "極樂歸舟-第5集",
+              "video": "56-154-0005",
+              "audio": null,
+              "cover": null,
+              "lecture_time": "2025-11-22",
+              "update_time": 1763740800,
+              "author": "刘素云老师",
+              "episode": 5,
+              "num": "56-154-0005"
+            },
+            {
+              "id": 220,
+              "title": "極樂歸舟-第6集",
+              "video": "56-154-0006",
+              "audio": null,
+              "cover": null,
+              "lecture_time": "2025-11-22",
+              "update_time": 1763740800,
+              "author": "刘素云老师",
+              "episode": 6,
+              "num": "56-154-0006"
+            },
+            {
+              "id": 221,
+              "title": "極樂歸舟-第7集",
+              "video": "56-154-0007",
+              "audio": null,
+              "cover": null,
+              "lecture_time": "2025-11-22",
+              "update_time": 1763740800,
+              "author": "刘素云老师",
+              "episode": 7,
+              "num": "56-154-0007"
             }
           ]
         },
@@ -1655,117 +3721,6 @@
               "author": "刘素云老师",
               "episode": 5,
               "num": "56-137-0005"
-            }
-          ]
-        },
-        {
-          "id": 29,
-          "title": "劉老師答問",
-          "total": 2,
-          "album_num": "52-458",
-          "cover": "https://m.xiuliuhe.org/static/image/52-458.jpg",
-          "author": "劉素雲老師",
-          "path": [
-            "专题讲演"
-          ],
-          "episodes": [
-            {
-              "id": 189,
-              "title": "劉老師答問-第1集",
-              "video": "52-458-0001",
-              "audio": null,
-              "cover": null,
-              "lecture_time": "2025-11-22",
-              "update_time": 1763740800,
-              "author": "刘素云老师",
-              "episode": 1,
-              "num": "52-458-0001"
-            },
-            {
-              "id": 190,
-              "title": "劉老師答問-第2集",
-              "video": "52-458-0002",
-              "audio": null,
-              "cover": null,
-              "lecture_time": "2025-11-22",
-              "update_time": 1763740800,
-              "author": "刘素云老师",
-              "episode": 2,
-              "num": "52-458-0002"
-            }
-          ]
-        },
-        {
-          "id": 32,
-          "title": "學佛答問",
-          "total": 3,
-          "album_num": "56-126",
-          "cover": "https://m.xiuliuhe.org/static/image/56-126.jpg",
-          "author": "劉素雲老師",
-          "path": [
-            "专题讲演"
-          ],
-          "episodes": [
-            {
-              "id": 200,
-              "title": "學佛答問-第1集",
-              "video": "56-126-0001",
-              "audio": null,
-              "cover": null,
-              "lecture_time": "2025-11-22",
-              "update_time": 1763740800,
-              "author": "刘素云老师",
-              "episode": 1,
-              "num": "56-126-0001"
-            },
-            {
-              "id": 201,
-              "title": "學佛答問-第2集",
-              "video": "56-126-0002",
-              "audio": null,
-              "cover": null,
-              "lecture_time": "2025-11-22",
-              "update_time": 1763740800,
-              "author": "刘素云老师",
-              "episode": 2,
-              "num": "56-126-0002"
-            },
-            {
-              "id": 202,
-              "title": "學佛答問-第3集",
-              "video": "56-126-0003",
-              "audio": null,
-              "cover": null,
-              "lecture_time": "2025-11-22",
-              "update_time": 1763740800,
-              "author": "刘素云老师",
-              "episode": 3,
-              "num": "56-126-0003"
-            }
-          ]
-        },
-        {
-          "id": 30,
-          "title": "一門深入 長時薰修",
-          "total": 1,
-          "album_num": "56-099",
-          "cover": "https://m.xiuliuhe.org/static/image/56-099.jpg",
-          "author": "劉素雲老師",
-          "path": [
-            "专题讲演"
-          ],
-          "episodes": [
-            {
-              "id": 188,
-              "title": "一門深入 長時薰修-全1集",
-              "video": "56-099-0001",
-              "audio": null,
-              "cover": null,
-              "lecture_time": "2025-11-22",
-              "update_time": 1763740800,
-              "author": "刘素云老师",
-              "episode": 1,
-              "num": "56-099-0001"
             }
           ]
         },
@@ -1891,6 +3846,117 @@
           ]
         },
         {
+          "id": 30,
+          "title": "一門深入 長時薰修",
+          "total": 1,
+          "album_num": "56-099",
+          "cover": "https://m.xiuliuhe.org/static/image/56-099.jpg",
+          "author": "劉素雲老師",
+          "path": [
+            "专题讲演"
+          ],
+          "episodes": [
+            {
+              "id": 188,
+              "title": "一門深入 長時薰修-全1集",
+              "video": "56-099-0001",
+              "audio": null,
+              "cover": null,
+              "lecture_time": "2025-11-22",
+              "update_time": 1763740800,
+              "author": "刘素云老师",
+              "episode": 1,
+              "num": "56-099-0001"
+            }
+          ]
+        },
+        {
+          "id": 29,
+          "title": "劉老師答問",
+          "total": 2,
+          "album_num": "52-458",
+          "cover": "https://m.xiuliuhe.org/static/image/52-458.jpg",
+          "author": "劉素雲老師",
+          "path": [
+            "专题讲演"
+          ],
+          "episodes": [
+            {
+              "id": 189,
+              "title": "劉老師答問-第1集",
+              "video": "52-458-0001",
+              "audio": null,
+              "cover": null,
+              "lecture_time": "2025-11-22",
+              "update_time": 1763740800,
+              "author": "刘素云老师",
+              "episode": 1,
+              "num": "52-458-0001"
+            },
+            {
+              "id": 190,
+              "title": "劉老師答問-第2集",
+              "video": "52-458-0002",
+              "audio": null,
+              "cover": null,
+              "lecture_time": "2025-11-22",
+              "update_time": 1763740800,
+              "author": "刘素云老师",
+              "episode": 2,
+              "num": "52-458-0002"
+            }
+          ]
+        },
+        {
+          "id": 32,
+          "title": "學佛答問",
+          "total": 3,
+          "album_num": "56-126",
+          "cover": "https://m.xiuliuhe.org/static/image/56-126.jpg",
+          "author": "劉素雲老師",
+          "path": [
+            "专题讲演"
+          ],
+          "episodes": [
+            {
+              "id": 200,
+              "title": "學佛答問-第1集",
+              "video": "56-126-0001",
+              "audio": null,
+              "cover": null,
+              "lecture_time": "2025-11-22",
+              "update_time": 1763740800,
+              "author": "刘素云老师",
+              "episode": 1,
+              "num": "56-126-0001"
+            },
+            {
+              "id": 201,
+              "title": "學佛答問-第2集",
+              "video": "56-126-0002",
+              "audio": null,
+              "cover": null,
+              "lecture_time": "2025-11-22",
+              "update_time": 1763740800,
+              "author": "刘素云老师",
+              "episode": 2,
+              "num": "56-126-0002"
+            },
+            {
+              "id": 202,
+              "title": "學佛答問-第3集",
+              "video": "56-126-0003",
+              "audio": null,
+              "cover": null,
+              "lecture_time": "2025-11-22",
+              "update_time": 1763740800,
+              "author": "刘素云老师",
+              "episode": 3,
+              "num": "56-126-0003"
+            }
+          ]
+        },
+        {
           "id": 28,
           "title": "婚姻與家庭",
           "total": 1,
@@ -1916,6 +3982,31 @@
           ]
         },
         {
+          "id": 25,
+          "title": "善待眾生就是善待自己",
+          "total": 1,
+          "album_num": "52-452",
+          "cover": "https://m.xiuliuhe.org/static/image/52-452.jpg",
+          "author": "劉素雲老師",
+          "path": [
+            "专题讲演"
+          ],
+          "episodes": [
+            {
+              "id": 184,
+              "title": "善待眾生就是善待自己-全1集",
+              "video": "52-452-0001",
+              "audio": null,
+              "cover": null,
+              "lecture_time": "2025-11-22",
+              "update_time": 1763740800,
+              "author": "刘素云老师",
+              "episode": 1,
+              "num": "52-452-0001"
+            }
+          ]
+        },
+        {
           "id": 27,
           "title": "學佛人的樣子",
           "total": 1,
@@ -1937,6 +4028,156 @@
               "author": "刘素云老师",
               "episode": 1,
               "num": "52-456-0001"
+            }
+          ]
+        },
+        {
+          "id": 23,
+          "title": "和諧家庭",
+          "total": 1,
+          "album_num": "52-445",
+          "cover": "https://m.xiuliuhe.org/static/image/52-445.jpg",
+          "author": "劉素雲老師",
+          "path": [
+            "专题讲演"
+          ],
+          "episodes": [
+            {
+              "id": 182,
+              "title": "和諧家庭-全1集",
+              "video": "52-445-0001",
+              "audio": null,
+              "cover": null,
+              "lecture_time": "2025-11-22",
+              "update_time": 1763740800,
+              "author": "刘素云老师",
+              "episode": 1,
+              "num": "52-445-0001"
+            }
+          ]
+        },
+        {
+          "id": 24,
+          "title": "我們該做些什麼",
+          "total": 1,
+          "album_num": "52-446",
+          "cover": "https://m.xiuliuhe.org/static/image/52-446.jpg",
+          "author": "劉素雲老師",
+          "path": [
+            "专题讲演"
+          ],
+          "episodes": [
+            {
+              "id": 183,
+              "title": "我們該做些什麼-全1集",
+              "video": "52-446-0001",
+              "audio": null,
+              "cover": null,
+              "lecture_time": "2025-11-22",
+              "update_time": 1763740800,
+              "author": "刘素云老师",
+              "episode": 1,
+              "num": "52-446-0001"
+            }
+          ]
+        },
+        {
+          "id": 26,
+          "title": "走出學佛誤區 開啟智慧之門",
+          "total": 1,
+          "album_num": "52-453",
+          "cover": "https://m.xiuliuhe.org/static/image/52-453.jpg",
+          "author": "劉素雲老師",
+          "path": [
+            "专题讲演"
+          ],
+          "episodes": [
+            {
+              "id": 185,
+              "title": "走出學佛誤區 開啟智慧之門-全1集",
+              "video": "52-453-0001",
+              "audio": null,
+              "cover": null,
+              "lecture_time": "2025-11-22",
+              "update_time": 1763740800,
+              "author": "刘素云老师",
+              "episode": 1,
+              "num": "52-453-0001"
+            }
+          ]
+        },
+        {
+          "id": 22,
+          "title": "淨土大經解演義學習心得",
+          "total": 1,
+          "album_num": "52-444",
+          "cover": "https://m.xiuliuhe.org/static/image/52-444.jpg",
+          "author": "劉素雲老師",
+          "path": [
+            "专题讲演"
+          ],
+          "episodes": [
+            {
+              "id": 181,
+              "title": "淨土大經解演義學習心得-全1集",
+              "video": "52-444-0001",
+              "audio": null,
+              "cover": null,
+              "lecture_time": "2025-11-22",
+              "update_time": 1763740800,
+              "author": "刘素云老师",
+              "episode": 1,
+              "num": "52-444-0001"
+            }
+          ]
+        },
+        {
+          "id": 19,
+          "title": "紀念恩師圓寂三週年",
+          "total": 1,
+          "album_num": "PC-040",
+          "cover": "https://m.xiuliuhe.org/static/image/PC-040.jpg",
+          "author": "劉素雲老師",
+          "path": [
+            "专题讲演"
+          ],
+          "episodes": [
+            {
+              "id": 169,
+              "title": "紀念恩師圓寂三週年-第1集",
+              "video": "PC-040-0001",
+              "audio": "",
+              "cover": "",
+              "lecture_time": "2025-07-22",
+              "update_time": 1753137829,
+              "author": "刘素云老师",
+              "episode": 1,
+              "num": "PC-040-0001"
+            }
+          ]
+        },
+        {
+          "id": 18,
+          "title": "師父我聽懂了",
+          "total": 1,
+          "album_num": "PC-039",
+          "cover": "https://m.xiuliuhe.org/static/image/PC-039.jpg",
+          "author": "劉素雲老師",
+          "path": [
+            "专题讲演"
+          ],
+          "episodes": [
+            {
+              "id": 168,
+              "title": "師父我聽懂了-第1集",
+              "video": "PC-039-0001",
+              "audio": "",
+              "cover": "",
+              "lecture_time": "2025-03-22",
+              "update_time": 1752283345,
+              "author": "刘素云老师",
+              "episode": 1,
+              "num": "PC-039-0001"
             }
           ]
         },
@@ -2038,192 +4279,6 @@
           ]
         },
         {
-          "id": 26,
-          "title": "走出學佛誤區 開啟智慧之門",
-          "total": 1,
-          "album_num": "52-453",
-          "cover": "https://m.xiuliuhe.org/static/image/52-453.jpg",
-          "author": "劉素雲老師",
-          "path": [
-            "专题讲演"
-          ],
-          "episodes": [
-            {
-              "id": 185,
-              "title": "走出學佛誤區 開啟智慧之門-全1集",
-              "video": "52-453-0001",
-              "audio": null,
-              "cover": null,
-              "lecture_time": "2025-11-22",
-              "update_time": 1763740800,
-              "author": "刘素云老师",
-              "episode": 1,
-              "num": "52-453-0001"
-            }
-          ]
-        },
-        {
-          "id": 24,
-          "title": "我們該做些什麼",
-          "total": 1,
-          "album_num": "52-446",
-          "cover": "https://m.xiuliuhe.org/static/image/52-446.jpg",
-          "author": "劉素雲老師",
-          "path": [
-            "专题讲演"
-          ],
-          "episodes": [
-            {
-              "id": 183,
-              "title": "我們該做些什麼-全1集",
-              "video": "52-446-0001",
-              "audio": null,
-              "cover": null,
-              "lecture_time": "2025-11-22",
-              "update_time": 1763740800,
-              "author": "刘素云老师",
-              "episode": 1,
-              "num": "52-446-0001"
-            }
-          ]
-        },
-        {
-          "id": 25,
-          "title": "善待眾生就是善待自己",
-          "total": 1,
-          "album_num": "52-452",
-          "cover": "https://m.xiuliuhe.org/static/image/52-452.jpg",
-          "author": "劉素雲老師",
-          "path": [
-            "专题讲演"
-          ],
-          "episodes": [
-            {
-              "id": 184,
-              "title": "善待眾生就是善待自己-全1集",
-              "video": "52-452-0001",
-              "audio": null,
-              "cover": null,
-              "lecture_time": "2025-11-22",
-              "update_time": 1763740800,
-              "author": "刘素云老师",
-              "episode": 1,
-              "num": "52-452-0001"
-            }
-          ]
-        },
-        {
-          "id": 22,
-          "title": "淨土大經解演義學習心得",
-          "total": 1,
-          "album_num": "52-444",
-          "cover": "https://m.xiuliuhe.org/static/image/52-444.jpg",
-          "author": "劉素雲老師",
-          "path": [
-            "专题讲演"
-          ],
-          "episodes": [
-            {
-              "id": 181,
-              "title": "淨土大經解演義學習心得-全1集",
-              "video": "52-444-0001",
-              "audio": null,
-              "cover": null,
-              "lecture_time": "2025-11-22",
-              "update_time": 1763740800,
-              "author": "刘素云老师",
-              "episode": 1,
-              "num": "52-444-0001"
-            }
-          ]
-        },
-        {
-          "id": 23,
-          "title": "和諧家庭",
-          "total": 1,
-          "album_num": "52-445",
-          "cover": "https://m.xiuliuhe.org/static/image/52-445.jpg",
-          "author": "劉素雲老師",
-          "path": [
-            "专题讲演"
-          ],
-          "episodes": [
-            {
-              "id": 182,
-              "title": "和諧家庭-全1集",
-              "video": "52-445-0001",
-              "audio": null,
-              "cover": null,
-              "lecture_time": "2025-11-22",
-              "update_time": 1763740800,
-              "author": "刘素云老师",
-              "episode": 1,
-              "num": "52-445-0001"
-            }
-          ]
-        },
-        {
-          "id": 16,
-          "title": "覺光遠照:老法師的的六大事業",
-          "total": 1,
-          "album_num": "PC-037",
-          "cover": "https://m.xiuliuhe.org/static/image/PC-037.jpg",
-          "author": "劉素雲老師",
-          "path": [
-            "专题讲演"
-          ],
-          "episodes": [
-            {
-              "id": 158,
-              "title": "覺光遠照:老法師的的六大事業-第1集",
-              "video": "PC-037-0001",
-              "audio": "",
-              "cover": "",
-              "lecture_time": "2022-09-05",
-              "update_time": 1736726400,
-              "author": "刘素云老师",
-              "episode": 1,
-              "num": "PC-037-0001"
-            },
-            {
-              "id": 159,
-              "title": "覺光遠照:老法師的的六大事業-第2集",
-              "video": "PC-037-0002",
-              "audio": "",
-              "cover": "",
-              "lecture_time": "2022-09-07",
-              "update_time": 1736726400,
-              "author": "刘素云老师",
-              "episode": 2,
-              "num": "PC-037-0002"
-            },
-            {
-              "id": 160,
-              "title": "覺光遠照:老法師的的六大事業-第3集",
-              "video": "PC-037-0003",
-              "audio": "",
-              "cover": "",
-              "lecture_time": "2022-09-09",
-              "update_time": 1736726400,
-              "author": "刘素云老师",
-              "episode": 3,
-              "num": "PC-037-0003"
-            },
-            {
-              "id": 161,
-              "title": "覺光遠照:老法師的的六大事業-第4集",
-              "video": "PC-037-0004",
-              "audio": "",
-              "cover": "",
-              "lecture_time": "2022-09-11",
-              "update_time": 1736726400,
-              "author": "刘素云老师",
-              "episode": 4,
-              "num": "PC-037-0004"
-            }
-          ]
-        },
-        {
           "id": 20,
           "title": "六和小院六和人",
           "total": 4,
@@ -2310,52 +4365,125 @@
           ]
         },
         {
-          "id": 18,
-          "title": "師父我聽懂了",
+          "id": 16,
+          "title": "覺光遠照:老法師的的六大事業",
           "total": 1,
-          "album_num": "PC-039",
-          "cover": "https://m.xiuliuhe.org/static/image/PC-039.jpg",
+          "album_num": "PC-037",
+          "cover": "https://m.xiuliuhe.org/static/image/PC-037.jpg",
           "author": "劉素雲老師",
           "path": [
             "专题讲演"
           ],
           "episodes": [
             {
-              "id": 168,
-              "title": "師父我聽懂了-第1集",
-              "video": "PC-039-0001",
+              "id": 158,
+              "title": "覺光遠照:老法師的的六大事業-第1集",
+              "video": "PC-037-0001",
               "audio": "",
               "cover": "",
-              "lecture_time": "2025-03-22",
-              "update_time": 1752283345,
+              "lecture_time": "2022-09-05",
+              "update_time": 1736726400,
               "author": "刘素云老师",
               "episode": 1,
-              "num": "PC-039-0001"
+              "num": "PC-037-0001"
+            },
+            {
+              "id": 159,
+              "title": "覺光遠照:老法師的的六大事業-第2集",
+              "video": "PC-037-0002",
+              "audio": "",
+              "cover": "",
+              "lecture_time": "2022-09-07",
+              "update_time": 1736726400,
+              "author": "刘素云老师",
+              "episode": 2,
+              "num": "PC-037-0002"
+            },
+            {
+              "id": 160,
+              "title": "覺光遠照:老法師的的六大事業-第3集",
+              "video": "PC-037-0003",
+              "audio": "",
+              "cover": "",
+              "lecture_time": "2022-09-09",
+              "update_time": 1736726400,
+              "author": "刘素云老师",
+              "episode": 3,
+              "num": "PC-037-0003"
+            },
+            {
+              "id": 161,
+              "title": "覺光遠照:老法師的的六大事業-第4集",
+              "video": "PC-037-0004",
+              "audio": "",
+              "cover": "",
+              "lecture_time": "2022-09-11",
+              "update_time": 1736726400,
+              "author": "刘素云老师",
+              "episode": 4,
+              "num": "PC-037-0004"
             }
           ]
         },
         {
-          "id": 19,
-          "title": "紀念恩師圓寂三週年",
-          "total": 1,
-          "album_num": "PC-040",
-          "cover": "https://m.xiuliuhe.org/static/image/PC-040.jpg",
+          "id": 13,
+          "title": "學釋迦佛 走釋迦路",
+          "total": 2,
+          "album_num": "56-115",
+          "cover": "https://i.yyii.info/uploads/image/video/album/2017/12/07bd943aedb6730705a54fda1dd8277b.jpg",
           "author": "劉素雲老師",
           "path": [
             "专题讲演"
           ],
           "episodes": [
             {
-              "id": 169,
-              "title": "紀念恩師圓寂三週年-第1集",
-              "video": "PC-040-0001",
+              "id": 148,
+              "title": "學釋迦佛 走釋迦路-第1集",
+              "video": "56-115-0001",
               "audio": "",
               "cover": "",
-              "lecture_time": "2025-07-22",
-              "update_time": 1753137829,
+              "lecture_time": "2024-08-02",
+              "update_time": 1722599503,
               "author": "刘素云老师",
               "episode": 1,
-              "num": "PC-040-0001"
+              "num": "56-115-0001"
+            },
+            {
+              "id": 149,
+              "title": "學釋迦佛 走釋迦路-第2集",
+              "video": "56-115-0002",
+              "audio": "",
+              "cover": "",
+              "lecture_time": "2024-08-02",
+              "update_time": 1722599503,
+              "author": "刘素云老师",
+              "episode": 2,
+              "num": "56-115-0002"
+            }
+          ]
+        },
+        {
+          "id": 12,
+          "title": "平凡人生 表非凡大法",
+          "total": 1,
+          "album_num": "PC-030",
+          "cover": "https://i.yyii.info/uploads/image/video/album/20221122/3ea9d64983e961edaaa41dabcc051d6e.jpg",
+          "author": "劉素雲老師",
+          "path": [
+            "专题讲演"
+          ],
+          "episodes": [
+            {
+              "id": 155,
+              "title": "平凡人生 表非凡大法-全1集",
+              "video": "PC-030-0001",
+              "audio": "",
+              "cover": "",
+              "lecture_time": "2024-08-03",
+              "update_time": 1722599503,
+              "author": "刘素云老师",
+              "episode": 1,
+              "num": "PC-030-0001"
             }
           ]
         },
@@ -2381,31 +4509,6 @@
               "author": "刘素云老师",
               "episode": 1,
               "num": "PC-036-0001"
-            }
-          ]
-        },
-        {
-          "id": 14,
-          "title": "師父對我說",
-          "total": 1,
-          "album_num": "PC-035",
-          "cover": "https://i.yyii.info/storage/preview/1200/picture/2025/01/26081d40ab16bd14f94ee67bd4640a66.jpg",
-          "author": "劉素雲老師",
-          "path": [
-            "专题讲演"
-          ],
-          "episodes": [
-            {
-              "id": 156,
-              "title": "師父對我說-全1集",
-              "video": "PC-035-0001",
-              "audio": "",
-              "cover": "",
-              "lecture_time": "2025-01-02",
-              "update_time": 1735776000,
-              "author": "刘素云老师",
-              "episode": 1,
-              "num": "PC-035-0001"
             }
           ]
         },
@@ -2479,164 +4582,6 @@
               "author": "刘素云老师",
               "episode": 5,
               "num": "56-124-0005"
-            }
-          ]
-        },
-        {
-          "id": 8,
-          "title": "沐法悟心",
-          "total": 10,
-          "album_num": "PC-029",
-          "cover": "https://i.yyii.info/uploads/image/video/album/20221109/469fea1761930799c3b24a3f3bbc35e1.jpg",
-          "author": "劉素雲老師",
-          "path": [
-            "专题讲演"
-          ],
-          "episodes": [
-            {
-              "id": 122,
-              "title": "沐法悟心-第1集",
-              "video": "PC-029-0001",
-              "audio": "",
-              "cover": "",
-              "lecture_time": "2024-08-02",
-              "update_time": 1722599503,
-              "author": "刘素云老师",
-              "episode": 1,
-              "num": "PC-029-0001"
-            },
-            {
-              "id": 123,
-              "title": "沐法悟心-第2集",
-              "video": "PC-029-0002",
-              "audio": "",
-              "cover": "",
-              "lecture_time": "2024-08-02",
-              "update_time": 1722599503,
-              "author": "刘素云老师",
-              "episode": 2,
-              "num": "PC-029-0002"
-            },
-            {
-              "id": 124,
-              "title": "沐法悟心-第3集",
-              "video": "PC-029-0003",
-              "audio": "",
-              "cover": "",
-              "lecture_time": "2024-08-02",
-              "update_time": 1722599503,
-              "author": "刘素云老师",
-              "episode": 3,
-              "num": "PC-029-0003"
-            },
-            {
-              "id": 125,
-              "title": "沐法悟心-第4集",
-              "video": "PC-029-0004",
-              "audio": "",
-              "cover": "",
-              "lecture_time": "2024-08-02",
-              "update_time": 1722599503,
-              "author": "刘素云老师",
-              "episode": 4,
-              "num": "PC-029-0004"
-            },
-            {
-              "id": 126,
-              "title": "沐法悟心-第5集",
-              "video": "PC-029-0005",
-              "audio": "",
-              "cover": "",
-              "lecture_time": "2024-08-02",
-              "update_time": 1722599503,
-              "author": "刘素云老师",
-              "episode": 5,
-              "num": "PC-029-0005"
-            },
-            {
-              "id": 127,
-              "title": "沐法悟心-第6集",
-              "video": "PC-029-0006",
-              "audio": "",
-              "cover": "",
-              "lecture_time": "2024-08-02",
-              "update_time": 1722599503,
-              "author": "刘素云老师",
-              "episode": 6,
-              "num": "PC-029-0006"
-            },
-            {
-              "id": 128,
-              "title": "沐法悟心-第7集",
-              "video": "PC-029-0007",
-              "audio": "",
-              "cover": "",
-              "lecture_time": "2024-08-02",
-              "update_time": 1722599503,
-              "author": "刘素云老师",
-              "episode": 7,
-              "num": "PC-029-0007"
-            },
-            {
-              "id": 129,
-              "title": "沐法悟心-第8集",
-              "video": "PC-029-0008",
-              "audio": "",
-              "cover": "",
-              "lecture_time": "2024-08-02",
-              "update_time": 1722599503,
-              "author": "刘素云老师",
-              "episode": 8,
-              "num": "PC-029-0008"
-            },
-            {
-              "id": 130,
-              "title": "沐法悟心-第9集",
-              "video": "PC-029-0009",
-              "audio": "",
-              "cover": "",
-              "lecture_time": "2024-08-02",
-              "update_time": 1722599503,
-              "author": "刘素云老师",
-              "episode": 9,
-              "num": "PC-029-0009"
-            },
-            {
-              "id": 131,
-              "title": "沐法悟心-第10集",
-              "video": "PC-029-0010",
-              "audio": "",
-              "cover": "",
-              "lecture_time": "2024-08-02",
-              "update_time": 1722599503,
-              "author": "刘素云老师",
-              "episode": 10,
-              "num": "PC-029-0010"
-            }
-          ]
-        },
-        {
-          "id": 12,
-          "title": "平凡人生 表非凡大法",
-          "total": 1,
-          "album_num": "PC-030",
-          "cover": "https://i.yyii.info/uploads/image/video/album/20221122/3ea9d64983e961edaaa41dabcc051d6e.jpg",
-          "author": "劉素雲老師",
-          "path": [
-            "专题讲演"
-          ],
-          "episodes": [
-            {
-              "id": 155,
-              "title": "平凡人生 表非凡大法-全1集",
-              "video": "PC-030-0001",
-              "audio": "",
-              "cover": "",
-              "lecture_time": "2024-08-03",
-              "update_time": 1722599503,
-              "author": "刘素云老师",
-              "episode": 1,
-              "num": "PC-030-0001"
             }
           ]
         },
@@ -2762,39 +4707,27 @@
           ]
         },
         {
-          "id": 13,
-          "title": "學釋迦佛 走釋迦路",
-          "total": 2,
-          "album_num": "56-115",
-          "cover": "https://i.yyii.info/uploads/image/video/album/2017/12/07bd943aedb6730705a54fda1dd8277b.jpg",
+          "id": 14,
+          "title": "師父對我說",
+          "total": 1,
+          "album_num": "PC-035",
+          "cover": "https://i.yyii.info/storage/preview/1200/picture/2025/01/26081d40ab16bd14f94ee67bd4640a66.jpg",
           "author": "劉素雲老師",
           "path": [
             "专题讲演"
           ],
           "episodes": [
             {
-              "id": 148,
-              "title": "學釋迦佛 走釋迦路-第1集",
-              "video": "56-115-0001",
+              "id": 156,
+              "title": "師父對我說-全1集",
+              "video": "PC-035-0001",
               "audio": "",
               "cover": "",
-              "lecture_time": "2024-08-02",
-              "update_time": 1722599503,
+              "lecture_time": "2025-01-02",
+              "update_time": 1735776000,
               "author": "刘素云老师",
               "episode": 1,
-              "num": "56-115-0001"
-            },
-            {
-              "id": 149,
-              "title": "學釋迦佛 走釋迦路-第2集",
-              "video": "56-115-0002",
-              "audio": "",
-              "cover": "",
-              "lecture_time": "2024-08-02",
-              "update_time": 1722599503,
-              "author": "刘素云老师",
-              "episode": 2,
-              "num": "56-115-0002"
+              "num": "PC-035-0001"
             }
           ]
         },
@@ -2928,103 +4861,6 @@
               "author": "刘素云老师",
               "episode": 10,
               "num": "PC-021-0010"
-            }
-          ]
-        },
-        {
-          "id": 6,
-          "title": "釋迦所以興出世 唯說彌陀本願海",
-          "total": 7,
-          "album_num": "PC-028",
-          "cover": "https://i.yyii.info/uploads/image/video/album/20221031/69c9f00c18a7d664dc34ea2a698482cd.jpg",
-          "author": "劉素雲老師",
-          "path": [
-            "专题讲演"
-          ],
-          "episodes": [
-            {
-              "id": 102,
-              "title": "釋迦所以興出世 唯說彌陀本願海-第1集",
-              "video": "PC-028-0001",
-              "audio": "",
-              "cover": "",
-              "lecture_time": "2024-08-02",
-              "update_time": 1722599503,
-              "author": "刘素云老师",
-              "episode": 1,
-              "num": "PC-028-0001"
-            },
-            {
-              "id": 103,
-              "title": "釋迦所以興出世 唯說彌陀本願海-第2集",
-              "video": "PC-028-0002",
-              "audio": "",
-              "cover": "",
-              "lecture_time": "2024-08-02",
-              "update_time": 1722599503,
-              "author": "刘素云老师",
-              "episode": 2,
-              "num": "PC-028-0002"
-            },
-            {
-              "id": 104,
-              "title": "釋迦所以興出世 唯說彌陀本願海-第3集",
-              "video": "PC-028-0003",
-              "audio": "",
-              "cover": "",
-              "lecture_time": "2024-08-02",
-              "update_time": 1722599503,
-              "author": "刘素云老师",
-              "episode": 3,
-              "num": "PC-028-0003"
-            },
-            {
-              "id": 105,
-              "title": "釋迦所以興出世 唯說彌陀本願海-第4集",
-              "video": "PC-028-0004",
-              "audio": "",
-              "cover": "",
-              "lecture_time": "2024-08-02",
-              "update_time": 1722599503,
-              "author": "刘素云老师",
-              "episode": 4,
-              "num": "PC-028-0004"
-            },
-            {
-              "id": 106,
-              "title": "釋迦所以興出世 唯說彌陀本願海-第5集",
-              "video": "PC-028-0005",
-              "audio": "",
-              "cover": "",
-              "lecture_time": "2024-08-02",
-              "update_time": 1722599503,
-              "author": "刘素云老师",
-              "episode": 5,
-              "num": "PC-028-0005"
-            },
-            {
-              "id": 107,
-              "title": "釋迦所以興出世 唯說彌陀本願海-第6集",
-              "video": "PC-028-0006",
-              "audio": "",
-              "cover": "",
-              "lecture_time": "2024-08-02",
-              "update_time": 1722599503,
-              "author": "刘素云老师",
-              "episode": 6,
-              "num": "PC-028-0006"
-            },
-            {
-              "id": 108,
-              "title": "釋迦所以興出世 唯說彌陀本願海-第7集",
-              "video": "PC-028-0007",
-              "audio": "",
-              "cover": "",
-              "lecture_time": "2024-08-02",
-              "update_time": 1722599503,
-              "author": "刘素云老师",
-              "episode": 7,
-              "num": "PC-028-0007"
             }
           ]
         },
@@ -3172,6 +5008,236 @@
               "num": "PC-031-0011"
             }
           ]
+        },
+        {
+          "id": 8,
+          "title": "沐法悟心",
+          "total": 10,
+          "album_num": "PC-029",
+          "cover": "https://i.yyii.info/uploads/image/video/album/20221109/469fea1761930799c3b24a3f3bbc35e1.jpg",
+          "author": "劉素雲老師",
+          "path": [
+            "专题讲演"
+          ],
+          "episodes": [
+            {
+              "id": 122,
+              "title": "沐法悟心-第1集",
+              "video": "PC-029-0001",
+              "audio": "",
+              "cover": "",
+              "lecture_time": "2024-08-02",
+              "update_time": 1722599503,
+              "author": "刘素云老师",
+              "episode": 1,
+              "num": "PC-029-0001"
+            },
+            {
+              "id": 123,
+              "title": "沐法悟心-第2集",
+              "video": "PC-029-0002",
+              "audio": "",
+              "cover": "",
+              "lecture_time": "2024-08-02",
+              "update_time": 1722599503,
+              "author": "刘素云老师",
+              "episode": 2,
+              "num": "PC-029-0002"
+            },
+            {
+              "id": 124,
+              "title": "沐法悟心-第3集",
+              "video": "PC-029-0003",
+              "audio": "",
+              "cover": "",
+              "lecture_time": "2024-08-02",
+              "update_time": 1722599503,
+              "author": "刘素云老师",
+              "episode": 3,
+              "num": "PC-029-0003"
+            },
+            {
+              "id": 125,
+              "title": "沐法悟心-第4集",
+              "video": "PC-029-0004",
+              "audio": "",
+              "cover": "",
+              "lecture_time": "2024-08-02",
+              "update_time": 1722599503,
+              "author": "刘素云老师",
+              "episode": 4,
+              "num": "PC-029-0004"
+            },
+            {
+              "id": 126,
+              "title": "沐法悟心-第5集",
+              "video": "PC-029-0005",
+              "audio": "",
+              "cover": "",
+              "lecture_time": "2024-08-02",
+              "update_time": 1722599503,
+              "author": "刘素云老师",
+              "episode": 5,
+              "num": "PC-029-0005"
+            },
+            {
+              "id": 127,
+              "title": "沐法悟心-第6集",
+              "video": "PC-029-0006",
+              "audio": "",
+              "cover": "",
+              "lecture_time": "2024-08-02",
+              "update_time": 1722599503,
+              "author": "刘素云老师",
+              "episode": 6,
+              "num": "PC-029-0006"
+            },
+            {
+              "id": 128,
+              "title": "沐法悟心-第7集",
+              "video": "PC-029-0007",
+              "audio": "",
+              "cover": "",
+              "lecture_time": "2024-08-02",
+              "update_time": 1722599503,
+              "author": "刘素云老师",
+              "episode": 7,
+              "num": "PC-029-0007"
+            },
+            {
+              "id": 129,
+              "title": "沐法悟心-第8集",
+              "video": "PC-029-0008",
+              "audio": "",
+              "cover": "",
+              "lecture_time": "2024-08-02",
+              "update_time": 1722599503,
+              "author": "刘素云老师",
+              "episode": 8,
+              "num": "PC-029-0008"
+            },
+            {
+              "id": 130,
+              "title": "沐法悟心-第9集",
+              "video": "PC-029-0009",
+              "audio": "",
+              "cover": "",
+              "lecture_time": "2024-08-02",
+              "update_time": 1722599503,
+              "author": "刘素云老师",
+              "episode": 9,
+              "num": "PC-029-0009"
+            },
+            {
+              "id": 131,
+              "title": "沐法悟心-第10集",
+              "video": "PC-029-0010",
+              "audio": "",
+              "cover": "",
+              "lecture_time": "2024-08-02",
+              "update_time": 1722599503,
+              "author": "刘素云老师",
+              "episode": 10,
+              "num": "PC-029-0010"
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "title": "釋迦所以興出世 唯說彌陀本願海",
+          "total": 7,
+          "album_num": "PC-028",
+          "cover": "https://i.yyii.info/uploads/image/video/album/20221031/69c9f00c18a7d664dc34ea2a698482cd.jpg",
+          "author": "劉素雲老師",
+          "path": [
+            "专题讲演"
+          ],
+          "episodes": [
+            {
+              "id": 102,
+              "title": "釋迦所以興出世 唯說彌陀本願海-第1集",
+              "video": "PC-028-0001",
+              "audio": "",
+              "cover": "",
+              "lecture_time": "2024-08-02",
+              "update_time": 1722599503,
+              "author": "刘素云老师",
+              "episode": 1,
+              "num": "PC-028-0001"
+            },
+            {
+              "id": 103,
+              "title": "釋迦所以興出世 唯說彌陀本願海-第2集",
+              "video": "PC-028-0002",
+              "audio": "",
+              "cover": "",
+              "lecture_time": "2024-08-02",
+              "update_time": 1722599503,
+              "author": "刘素云老师",
+              "episode": 2,
+              "num": "PC-028-0002"
+            },
+            {
+              "id": 104,
+              "title": "釋迦所以興出世 唯說彌陀本願海-第3集",
+              "video": "PC-028-0003",
+              "audio": "",
+              "cover": "",
+              "lecture_time": "2024-08-02",
+              "update_time": 1722599503,
+              "author": "刘素云老师",
+              "episode": 3,
+              "num": "PC-028-0003"
+            },
+            {
+              "id": 105,
+              "title": "釋迦所以興出世 唯說彌陀本願海-第4集",
+              "video": "PC-028-0004",
+              "audio": "",
+              "cover": "",
+              "lecture_time": "2024-08-02",
+              "update_time": 1722599503,
+              "author": "刘素云老师",
+              "episode": 4,
+              "num": "PC-028-0004"
+            },
+            {
+              "id": 106,
+              "title": "釋迦所以興出世 唯說彌陀本願海-第5集",
+              "video": "PC-028-0005",
+              "audio": "",
+              "cover": "",
+              "lecture_time": "2024-08-02",
+              "update_time": 1722599503,
+              "author": "刘素云老师",
+              "episode": 5,
+              "num": "PC-028-0005"
+            },
+            {
+              "id": 107,
+              "title": "釋迦所以興出世 唯說彌陀本願海-第6集",
+              "video": "PC-028-0006",
+              "audio": "",
+              "cover": "",
+              "lecture_time": "2024-08-02",
+              "update_time": 1722599503,
+              "author": "刘素云老师",
+              "episode": 6,
+              "num": "PC-028-0006"
+            },
+            {
+              "id": 108,
+              "title": "釋迦所以興出世 唯說彌陀本願海-第7集",
+              "video": "PC-028-0007",
+              "audio": "",
+              "cover": "",
+              "lecture_time": "2024-08-02",
+              "update_time": 1722599503,
+              "author": "刘素云老师",
+              "episode": 7,
+              "num": "PC-028-0007"
+            }
+          ]
         }
       ],
       "children": []
@@ -3201,7 +5267,7 @@
   ],
   "stats": {
     "categories": 3,
-    "albums": 35,
-    "episodes": 226
+    "albums": 37,
+    "episodes": 396
   }
 }
